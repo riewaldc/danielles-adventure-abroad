@@ -1,0 +1,27 @@
+{
+  "name": "danielles-adventure-abroad",
+  "version": "1.0.0",
+  "description": "An interactive personal travel journal documenting my study abroad and travel experiences.",
+  "main": "index.js",
+  
+"scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./docs/assets/css/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./docs/assets/css/output.css --minify"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/riewaldc/danielles-adventure-abroad.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/riewaldc/danielles-adventure-abroad/issues"
+  },
+  "homepage": "https://github.com/riewaldc/danielles-adventure-abroad#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

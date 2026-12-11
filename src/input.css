@@ -1,0 +1,19 @@
+/* Import Tailwind CSS */
+@import "tailwindcss";
+
+/* Website theme */
+@theme {
+
+    /* Color palette */
+    --color-cream: #F8F5EF;
+    --color-lavender: #E6DEF2;
+    --color-amethyst: #9966CC;
+    --color-deep-purple: #69468C;
+    --color-charcoal: #29262C;
+    --color-warm-white: #FFFDFC;
+
+    /* Typography */
+    --font-heading: Georgia, "Times New Roman", serif;
+    --font-body: Arial, Helvetica, sans-serif;
+
+}
