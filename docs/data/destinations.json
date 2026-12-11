@@ -1,0 +1,131 @@
+
+{
+    "scotland": {
+        "name": "Scotland",
+        "subtitle": "Saving the Best for Last",
+        "year": "2025",
+        "location": "Edinburgh",
+        "duration": "4 days, 3 nights",
+        "tripType": "Solo Travel",
+        "heroImage": "assets/images/scotland/hero.jpg",
+        "coverImage": "assets/images/scotland/cover.jpg",
+
+        "introduction": [
+            "Danielle traveled to Edinburgh toward the end of her study abroad experience, quite literally saving the best for last. Unlike several of her previous trips, this adventure was completely solo and was not centered around meeting up with friends or family. Despite only spending four days and three nights in Scotland, Edinburgh quickly became her favorite destination.",
+            "Blessed with mostly clear skies, Danielle spent her time exploring the city with three things determining where she went: cool views, good food, and making memories. From the historic architecture and beautiful landscapes to the smaller moments experienced along the way, Scotland became one of the most memorable parts of her time abroad."
+        ],
+
+        "attractions": [
+            {
+                "id": "edinburgh-castle",
+                "name": "Edinburgh Castle",
+                "category": "historic",
+                "location": "Edinburgh, Scotland",
+                "rating": 5,
+                "image": "assets/images/scotland/attractions/edinburgh-castle.jpg",
+                "description": "Danielle had so much fun exploring this beautiful historical castle. She enjoyed walking throughout the castle and even picked up a few miniature bottles of whisky to bring home as souvenirs."
+            },
+            {
+                "id": "scott-monument",
+                "name": "Scott Monument",
+                "category": "historic",
+                "location": "Edinburgh, Scotland",
+                "rating": 4,
+                "image": "assets/images/scotland/attractions/scott-monument.jpg",
+                "description": "Although Danielle only saw the Scott Monument in passing, she found its architecture beautiful and enjoyed seeing it while walking through Edinburgh."
+            },
+            {
+                "id": "princes-street-gardens",
+                "name": "Princes Street Gardens",
+                "category": "scenic",
+                "location": "Edinburgh, Scotland",
+                "rating": 5,
+                "image": "assets/images/scotland/attractions/princes-street-gardens.jpg",
+                "description": "Danielle had so much fun walking through these gardens and seeing Edinburgh Castle from a different perspective. Since she visited during the spring, the flowers throughout the gardens were breathtaking."
+            },
+            {
+                "id": "calton-hill",
+                "name": "Calton Hill",
+                "category": "scenic",
+                "location": "Edinburgh, Scotland",
+                "rating": 4,
+                "image": "assets/images/scotland/attractions/calton-hill.jpg",
+                "description": "A beautiful spot to take in the views of Edinburgh. Danielle visited at sunset, which made for the perfect ending to her first night in the city."
+            },
+            {
+                "id": "national-monument",
+                "name": "National Monument of Scotland",
+                "category": "historic",
+                "location": "Calton Hill, Edinburgh",
+                "rating": 4,
+                "image": "assets/images/scotland/attractions/national-monument.jpg",
+                "description": "Although getting onto the monument was a bit of a struggle, being able to sit atop it and enjoy everything Calton Hill had to offer was an amazing experience."
+            },
+            {
+                "id": "dean-village",
+                "name": "Dean Village",
+                "category": "scenic",
+                "location": "Edinburgh, Scotland",
+                "rating": 5,
+                "image": "assets/images/scotland/attractions/dean-village.jpg",
+                "description": "Dean Village was one of Danielle's favorite places in Edinburgh. Walking along the water to reach the village was incredibly peaceful, and the views of the houses lined up along the water made the experience even better."
+            },
+            {
+                "id": "st-bernards-well",
+                "name": "St Bernard's Well",
+                "category": "scenic",
+                "location": "Edinburgh, Scotland",
+                "rating": 5,
+                "image": "assets/images/scotland/attractions/st-bernards-well.jpg",
+                "description": "Much like the walk to Dean Village, visiting St Bernard's Well was an incredibly peaceful experience. The surrounding nature and beautiful sights made the walk especially enjoyable."
+            },
+            {
+                "id": "victoria-street",
+                "name": "Victoria Street",
+                "category": "experiences",
+                "location": "Edinburgh, Scotland",
+                "rating": 5,
+                "image": "assets/images/scotland/attractions/victoria-street.jpg",
+                "description": "Danielle had the privilege of staying not too far from Victoria Street and often found herself visiting Knoops. The colorful street was beautiful throughout the day but was especially pretty at night."
+            },
+            {
+                "id": "royal-mile",
+                "name": "Royal Mile",
+                "category": "experiences",
+                "location": "Edinburgh, Scotland",
+                "rating": 4,
+                "image": "assets/images/scotland/attractions/royal-mile.jpg",
+                "description": "Danielle enjoyed walking down the Royal Mile and exploring the shops that lined the street. She even had the opportunity to watch a magician perform while walking through the area."
+            },
+            {
+                "id": "highland-cows",
+                "name": "Highland Cows",
+                "category": "experiences",
+                "location": "Scotland",
+                "rating": 5,
+                "image": "assets/images/scotland/attractions/highland-cows.jpg",
+                "description": "If Danielle could rate something 100 stars, she would. Although the location she visited was a good distance from the main Edinburgh attractions, the journey was completely worth it to see the Highland cows."
+            },
+            {
+                "id": "lauriston-castle",
+                "name": "Lauriston Castle",
+                "category": "historic",
+                "location": "Edinburgh, Scotland",
+                "rating": 5,
+                "image": "assets/images/scotland/attractions/lauriston-castle.jpg",
+                "description": "Although Lauriston Castle was also a bit outside central Edinburgh, the beautiful views and serenity Danielle experienced while visiting made it well worth the trip. If she were to return to Edinburgh, this would definitely be somewhere she would visit again."
+            }
+        ],
+
+        "navigation": {
+            "previous": {
+                "name": "England",
+                "path": "destinations/england.html"
+            },
+            "next": {
+                "name": "Wales",
+                "path": "destinations/wales.html"
+            }
+        }
+    }
+}

@@ -17,3 +17,76 @@
     --font-body: Arial, Helvetica, sans-serif;
 
 }
+
+/* Global website styling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Accessible keyboard navigation */
+
+:focus-visible {
+    outline: 2px solid var(--color-deep-purple);
+    outline-offset: 4px;
+}
+
+/* Text selection styling */
+
+::selection {
+    background-color: var(--color-lavender);
+    color: var(--color-charcoal);
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+}
+
+
+/* ==============================
+   PHOTO GALLERY AND LIGHTBOX
+   ============================== */
+
+#photo-lightbox::backdrop {
+    background-color: rgba(20, 17, 24, 0.9);
+}
+
+#photo-lightbox button {
+    transition: background-color 0.2s ease;
+}
+
+#photo-lightbox button:focus-visible {
+    outline: 2px solid var(--color-lavender);
+    outline-offset: 4px;
+}
+
+.gallery-card:focus-visible {
+    outline: 2px solid var(--color-deep-purple);
+    outline-offset: 5px;
+    border-radius: 8px;
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #photo-lightbox button {
+        transition: none;
+    }
+
+}

@@ -8,39 +8,603 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
+    <meta name="description"
+          content="Explore Danielle's 2025 study abroad
+          adventures, travel experiences, photographs,
+          and destination recommendations.">
+
     <title>Danielle's Adventure Abroad</title>
 
     <link rel="stylesheet" href="./assets/css/output.css">
 </head>
 
-<body class="bg-cream text-charcoal font-body">
+<body class="bg-cream text-charcoal font-body
+             min-h-screen flex flex-col">
 
-    <main class="min-h-screen flex flex-col
-                 items-center justify-center
-                 text-center px-6">
+    <!-- Shared navigation -->
+    <div id="site-header"></div>
 
-        <p class="hero-date text-deep-purple uppercase
-                  tracking-widest mb-4">
-            January – June 2025
-        </p>
+    <main class="flex-1">
 
-        <h1 class="hero-title font-heading text-4xl
-                   md:text-6xl mb-6">
-            Danielle's Adventure Abroad
-        </h1>
+        <!-- HERO SECTION -->
+        <section id="hero">
 
-        <p class="hero-description text-lg max-w-xl mb-8">
-            Five months abroad. Countless memories.
-            A collection of destinations, experiences,
-            photographs, and personal adventures.
-        </p>
+            <div class="overflow-hidden">
 
-        <span class="hero-label bg-lavender text-deep-purple
-                     px-6 py-3 rounded-full">
-            Website Coming Soon
-        </span>
+                <img
+                    src="./assets/images/shared/hero.jpg"
+                    alt="Photograph from Danielle's travels abroad"
+                    class="hero-image w-full h-[300px]
+                           md:h-[450px] lg:h-[550px]
+                           object-cover"
+                    fetchpriority="high">
+
+            </div>
+
+            <div class="bg-lavender text-center
+                        px-6 py-12 md:py-16">
+
+                <p class="hero-date text-deep-purple
+                          uppercase tracking-widest
+                          text-sm mb-4">
+
+                    January – June 2025
+
+                </p>
+
+                <h1 class="hero-title font-heading
+                           text-4xl md:text-6xl mb-5">
+
+                    A Little Further From Home
+
+                </h1>
+
+                <p class="hero-description text-lg
+                          text-deep-purple mb-8">
+
+                    Five months abroad. Countless memories.
+
+                </p>
+
+                <a href="#destinations"
+                   class="hero-label inline-block
+                          bg-deep-purple text-white
+                          px-7 py-3 rounded-full
+                          hover:bg-charcoal
+                          transition-colors duration-300">
+
+                    Explore the Adventure &darr;
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT THE ADVENTURE -->
+        <section id="about"
+                 class="max-w-5xl mx-auto
+                        px-6 py-16 md:py-24">
+
+            <div class="reveal text-center">
+
+                <p class="uppercase tracking-widest
+                          text-sm text-deep-purple mb-3">
+
+                    The Beginning
+
+                </p>
+
+                <h2 class="font-heading text-3xl
+                           md:text-4xl mb-6">
+
+                    About the Adventure
+
+                </h2>
+
+                <div class="max-w-3xl mx-auto
+                            space-y-4 leading-relaxed">
+
+                    <p>
+                        In January 2025, Danielle began
+                        a five-month study abroad adventure
+                        in London, England. What started
+                        as an opportunity to study in
+                        another country became an experience
+                        filled with new cultures, friendships,
+                        destinations, and memories.
+                    </p>
+
+                    <p>
+                        Throughout her time abroad, Danielle
+                        explored different cities, tried
+                        new foods, reunited with friends,
+                        and discovered places she hopes
+                        to return to someday.
+                    </p>
+
+                    <p>
+                        This travel journal brings together
+                        her personal experiences, photographs,
+                        and recommendations from those
+                        five months abroad.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Travel statistics -->
+            <div class="grid grid-cols-3 gap-3
+                        md:gap-6 mt-10">
+
+                <div class="reveal bg-lavender
+                            rounded-lg p-4 md:p-6 text-center">
+
+                    <p class="font-heading text-3xl
+                              md:text-5xl text-deep-purple">
+                        6
+                    </p>
+
+                    <p class="text-xs md:text-sm mt-2">
+                        Destinations
+                    </p>
+
+                </div>
+
+                <div class="reveal bg-lavender
+                            rounded-lg p-4 md:p-6 text-center">
+
+                    <p class="font-heading text-3xl
+                              md:text-5xl text-deep-purple">
+                        5
+                    </p>
+
+                    <p class="text-xs md:text-sm mt-2">
+                        Months Abroad
+                    </p>
+
+                </div>
+
+                <div class="reveal bg-lavender
+                            rounded-lg p-4 md:p-6 text-center">
+
+                    <p class="font-heading text-xl
+                              md:text-4xl text-deep-purple">
+                        Countless
+                    </p>
+
+                    <p class="text-xs md:text-sm mt-2">
+                        Memories
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DESTINATIONS -->
+        <section id="destinations"
+                 class="max-w-7xl mx-auto
+                        px-6 pb-16 md:pb-24">
+
+            <div class="reveal text-center mb-10">
+
+                <p class="uppercase tracking-widest
+                          text-sm text-deep-purple mb-3">
+
+                    Places Along the Way
+
+                </p>
+
+                <h2 class="font-heading text-3xl
+                           md:text-5xl mb-4">
+
+                    Explore the Destinations
+
+                </h2>
+
+                <p class="text-deep-purple">
+
+                    Six destinations, each with its own story.
+
+                </p>
+
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2
+                        lg:grid-cols-3 gap-6 md:gap-8">
+
+                <!-- England -->
+                <a href="./destinations/england.html"
+                   class="destination-card reveal group
+                          block bg-warm-white rounded-lg
+                          overflow-hidden shadow-sm">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="./assets/images/england/cover.jpg"
+                            alt="Danielle's travels in England"
+                            loading="lazy"
+                            class="card-image w-full
+                                   aspect-[3/4] object-cover">
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="font-heading text-3xl mb-2">
+                            England
+                        </h3>
+
+                        <p class="text-sm leading-relaxed mb-4">
+                            From her home away from home in
+                            London to exploring smaller cities
+                            and historic landmarks.
+                        </p>
+
+                        <span class="text-deep-purple text-sm">
+                            Explore England &rarr;
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Scotland -->
+                <a href="./destinations/scotland.html"
+                   class="destination-card reveal group
+                          block bg-warm-white rounded-lg
+                          overflow-hidden shadow-sm">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="./assets/images/scotland/cover.jpg"
+                            alt="Danielle's travels in Scotland"
+                            loading="lazy"
+                            class="card-image w-full
+                                   aspect-[3/4] object-cover">
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="font-heading text-3xl mb-2">
+                            Scotland
+                        </h3>
+
+                        <p class="text-sm leading-relaxed mb-4">
+                            A solo adventure filled with
+                            beautiful views, good food, and
+                            unforgettable memories.
+                        </p>
+
+                        <span class="text-deep-purple text-sm">
+                            Explore Scotland &rarr;
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Wales -->
+                <a href="./destinations/wales.html"
+                   class="destination-card reveal group
+                          block bg-warm-white rounded-lg
+                          overflow-hidden shadow-sm">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="./assets/images/wales/cover.jpg"
+                            alt="Danielle's travels in Wales"
+                            loading="lazy"
+                            class="card-image w-full
+                                   aspect-[3/4] object-cover">
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="font-heading text-3xl mb-2">
+                            Wales
+                        </h3>
+
+                        <p class="text-sm leading-relaxed mb-4">
+                            A rainy adventure exploring coastal
+                            towns, historic places, and the
+                            beauty of northern Wales.
+                        </p>
+
+                        <span class="text-deep-purple text-sm">
+                            Explore Wales &rarr;
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- France -->
+                <a href="./destinations/france.html"
+                   class="destination-card reveal group
+                          block bg-warm-white rounded-lg
+                          overflow-hidden shadow-sm">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="./assets/images/france/cover.jpg"
+                            alt="Danielle's travels in France"
+                            loading="lazy"
+                            class="card-image w-full
+                                   aspect-[3/4] object-cover">
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="font-heading text-3xl mb-2">
+                            France
+                        </h3>
+
+                        <p class="text-sm leading-relaxed mb-4">
+                            A short but memorable family trip
+                            exploring Paris and experiencing
+                            the City of Love.
+                        </p>
+
+                        <span class="text-deep-purple text-sm">
+                            Explore France &rarr;
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Turkey -->
+                <a href="./destinations/turkey.html"
+                   class="destination-card reveal group
+                          block bg-warm-white rounded-lg
+                          overflow-hidden shadow-sm">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="./assets/images/turkey/cover.jpg"
+                            alt="Danielle's travels in Turkey"
+                            loading="lazy"
+                            class="card-image w-full
+                                   aspect-[3/4] object-cover">
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="font-heading text-3xl mb-2">
+                            Turkey
+                        </h3>
+
+                        <p class="text-sm leading-relaxed mb-4">
+                            Discovering the culture, local
+                            foods, hospitality, and beautiful
+                            sights of Istanbul.
+                        </p>
+
+                        <span class="text-deep-purple text-sm">
+                            Explore Turkey &rarr;
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Romania -->
+                <a href="./destinations/romania.html"
+                   class="destination-card reveal group
+                          block bg-warm-white rounded-lg
+                          overflow-hidden shadow-sm">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="./assets/images/romania/cover.jpg"
+                            alt="Danielle's travels in Romania"
+                            loading="lazy"
+                            class="card-image w-full
+                                   aspect-[3/4] object-cover">
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="font-heading text-3xl mb-2">
+                            Romania
+                        </h3>
+
+                        <p class="text-sm leading-relaxed mb-4">
+                            Exploring Bucharest and experiencing
+                            Romanian culture, friendship, and
+                            life outside the capital.
+                        </p>
+
+                        <span class="text-deep-purple text-sm">
+                            Explore Romania &rarr;
+                        </span>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ADDITIONAL EXPERIENCES -->
+        <section id="more-adventures"
+                 class="bg-lavender px-6 py-16 md:py-24">
+
+            <div class="max-w-7xl mx-auto">
+
+                <div class="reveal text-center mb-10">
+
+                    <p class="uppercase tracking-widest
+                              text-sm text-deep-purple mb-3">
+
+                        Beyond the Destinations
+
+                    </p>
+
+                    <h2 class="font-heading text-3xl
+                               md:text-5xl mb-4">
+
+                        More Than Just the Sights
+
+                    </h2>
+
+                    <p class="text-deep-purple">
+                        The smaller moments that made
+                        the adventure memorable.
+                    </p>
+
+                </div>
+
+                <div class="grid grid-cols-1
+                            md:grid-cols-3 gap-6">
+
+                    <!-- Food and Culture -->
+                    <a href="./food-culture.html"
+                       class="destination-card reveal
+                              block bg-warm-white rounded-lg
+                              overflow-hidden shadow-sm">
+
+                        <div class="overflow-hidden">
+
+                            <img
+                                src="./assets/images/food/cover.jpg"
+                                alt="Food experienced while abroad"
+                                loading="lazy"
+                                class="card-image w-full
+                                       aspect-square object-cover">
+
+                        </div>
+
+                        <div class="p-6 text-center">
+
+                            <h3 class="font-heading text-2xl mb-3">
+                                Food & Culture
+                            </h3>
+
+                            <p class="text-sm leading-relaxed mb-4">
+                                New flavors, familiar favorites,
+                                and the different cultures
+                                experienced along the way.
+                            </p>
+
+                            <span class="text-deep-purple text-sm">
+                                Explore Food & Culture &rarr;
+                            </span>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- Experiences -->
+                    <a href="./experiences.html"
+                       class="destination-card reveal
+                              block bg-warm-white rounded-lg
+                              overflow-hidden shadow-sm">
+
+                        <div class="overflow-hidden">
+
+                            <img
+                                src="./assets/images/experiences/cover.jpg"
+                                alt="Entertainment and experiences abroad"
+                                loading="lazy"
+                                class="card-image w-full
+                                       aspect-square object-cover">
+
+                        </div>
+
+                        <div class="p-6 text-center">
+
+                            <h3 class="font-heading text-2xl mb-3">
+                                Experiences
+                            </h3>
+
+                            <p class="text-sm leading-relaxed mb-4">
+                                Concerts, musicals, plays,
+                                and other experiences beyond
+                                traditional sightseeing.
+                            </p>
+
+                            <span class="text-deep-purple text-sm">
+                                Explore Experiences &rarr;
+                            </span>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- Photo Journal -->
+                    <a href="./photo-journal.html"
+                       class="destination-card reveal
+                              block bg-warm-white rounded-lg
+                              overflow-hidden shadow-sm">
+
+                        <div class="overflow-hidden">
+
+                            <img
+                                src="./assets/images/photo-journal/cover.jpg"
+                                alt="Favorite photographs from abroad"
+                                loading="lazy"
+                                class="card-image w-full
+                                       aspect-square object-cover">
+
+                        </div>
+
+                        <div class="p-6 text-center">
+
+                            <h3 class="font-heading text-2xl mb-3">
+                                Photo Journal
+                            </h3>
+
+                            <p class="text-sm leading-relaxed mb-4">
+                                Beautiful skies, favorite views,
+                                unexpected moments, and photographs
+                                worth remembering.
+                            </p>
+
+                            <span class="text-deep-purple text-sm">
+                                Explore the Gallery &rarr;
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
 
     </main>
+
+    <!-- Shared footer -->
+    <div id="site-footer"></div>
 
     <!-- GSAP Animation Library -->
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>

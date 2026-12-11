@@ -1,0 +1,93 @@
+
+{
+    "scotland": [
+        {
+            "id": "dean-village-walk",
+            "title": "Walking to Dean Village",
+            "location": "Edinburgh, Scotland",
+            "category": "nature",
+            "image": "assets/images/scotland/gallery/dean-village-walk.jpg",
+            "caption": "A peaceful walk along the water on the way to Dean Village."
+        },
+        {
+            "id": "dean-village-waterfall",
+            "title": "Dean Village Waterfall",
+            "location": "Edinburgh, Scotland",
+            "category": "nature",
+            "image": "assets/images/scotland/gallery/dean-village-waterfall.jpg",
+            "caption": "One of the beautiful sights along the water near Dean Village."
+        },
+        {
+            "id": "dv-bernard-walk",
+            "title": "A Peaceful Walk",
+            "location": "Edinburgh, Scotland",
+            "category": "nature",
+            "image": "assets/images/scotland/gallery/dv-bernard-walk.jpg",
+            "caption": "Enjoying the nature and scenery around Dean Village and St Bernard's Well."
+        },
+        {
+            "id": "haunted-walk",
+            "title": "Haunted Walk",
+            "location": "Edinburgh, Scotland",
+            "category": "experiences",
+            "image": "assets/images/scotland/gallery/haunted-walk.jpg",
+            "caption": "Another memory from exploring Edinburgh."
+        },
+        {
+            "id": "in-edinburgh-castle",
+            "title": "Inside Edinburgh Castle",
+            "location": "Edinburgh, Scotland",
+            "category": "architecture",
+            "image": "assets/images/scotland/gallery/in-edinburgh-castle.jpg",
+            "caption": "An additional photograph from Danielle's visit to Edinburgh Castle."
+        },
+        {
+            "id": "last-victoria-street",
+            "title": "Victoria Street",
+            "location": "Edinburgh, Scotland",
+            "category": "architecture",
+            "image": "assets/images/scotland/gallery/last-victoria-street.jpg",
+            "caption": "One of Danielle's favorite streets to visit while staying in Edinburgh."
+        },
+        {
+            "id": "more-cows",
+            "title": "More Highland Cows",
+            "location": "Scotland",
+            "category": "nature",
+            "image": "assets/images/scotland/gallery/more-cows.jpg",
+            "caption": "There could never be too many photographs of the Highland cows."
+        },
+        {
+            "id": "national-galleries",
+            "title": "National Galleries",
+            "location": "Edinburgh, Scotland",
+            "category": "architecture",
+            "image": "assets/images/scotland/gallery/national-galleries.jpg",
+            "caption": "A photograph from Danielle's time exploring Edinburgh."
+        },
+        {
+            "id": "night-cathedral",
+            "title": "Edinburgh at Night",
+            "location": "Edinburgh, Scotland",
+            "category": "architecture",
+            "image": "assets/images/scotland/gallery/night-cathedral.jpg",
+            "caption": "Exploring a different side of Edinburgh after dark."
+        },
+        {
+            "id": "raven-cemetary",
+            "title": "Cemetery Visit",
+            "location": "Edinburgh, Scotland",
+            "category": "experiences",
+            "image": "assets/images/scotland/gallery/raven-cemetary.jpg",
+            "caption": "One of the smaller moments captured while exploring Edinburgh."
+        },
+        {
+            "id": "witchery-shop",
+            "title": "The Witchery",
+            "location": "Edinburgh, Scotland",
+            "category": "experiences",
+            "image": "assets/images/scotland/gallery/witchery-shop.jpg",
+            "caption": "Another interesting sight discovered while walking through Edinburgh."
+        }
+    ]
+}
