@@ -54,7 +54,9 @@ async function loadDestination() {
 
         // Notify other scripts that the content is ready
         document.dispatchEvent(
-            new CustomEvent("destinationLoaded")
+            new CustomEvent("destinationLoaded", {
+                detail: destination
+            })
         );
 
         console.log(
@@ -184,6 +186,7 @@ function displayAttractions(attractions) {
         `;
 
         card.dataset.category = attraction.category;
+        card.dataset.city = attraction.city || "";
 
         const descriptionId =
             "attraction-description-" + index;

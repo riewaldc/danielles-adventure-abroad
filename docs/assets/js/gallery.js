@@ -37,6 +37,14 @@ async function initializeGallery() {
         }
 
         displayGallery(photos, grid);
+        document.dispatchEvent(
+            new CustomEvent("galleryLoaded", {
+                detail: {
+                    photos: photos,
+                    grid: grid
+                }
+            })
+        );
 
         if (typeof ScrollTrigger !== "undefined") {
             ScrollTrigger.refresh();

@@ -349,6 +349,202 @@
             "image": "assets/images/romania/gallery/sunset.jpg",
             "caption": "A beautiful moment captured as another day of Danielle's adventure came to an end."
         }
-    ]
-
+    ],
+    "france": [
+        {
+            "id": "danielle-on-menu",
+            "title": "Danielle on the Menu",
+            "location": "Paris, France",
+            "category": "experiences",
+            "image": "assets/images/france/gallery/danielle-on-menu.jpg",
+            "caption": "A fun and unexpected little discovery during Danielle's time in Paris."
+        },
+        {
+            "id": "duck",
+            "title": "A Feathered Friend",
+            "location": "Paris, France",
+            "category": "nature",
+            "image": "assets/images/france/gallery/duck.jpg",
+            "caption": "One of the smaller moments captured while exploring France."
+        },
+        {
+            "id": "eiffel-day-foliage",
+            "title": "The Eiffel Tower Through the Trees",
+            "location": "Paris, France",
+            "category": "scenery",
+            "image": "assets/images/france/gallery/eiffel-day-foliage.jpg",
+            "caption": "A different perspective of the Eiffel Tower surrounded by greenery during the day."
+        },
+        {
+            "id": "family-tower",
+            "title": "Family Memories at the Eiffel Tower",
+            "location": "Paris, France",
+            "category": "experiences",
+            "image": "assets/images/france/gallery/family-tower.JPG",
+            "caption": "One of the special memories Danielle was able to share with her family while visiting Paris."
+        },
+        {
+            "id": "inside-louvre",
+            "title": "Inside the Louvre",
+            "location": "Paris, France",
+            "category": "architecture",
+            "image": "assets/images/france/gallery/inside-louvre.jpg",
+            "caption": "A glimpse inside the beautiful museum that Danielle and her family were fortunate enough to visit."
+        },
+        {
+            "id": "love-locks",
+            "title": "Love Locks in the City of Love",
+            "location": "Paris, France",
+            "category": "experiences",
+            "image": "assets/images/france/gallery/love-locks.jpg",
+            "caption": "One of the little details Danielle captured while exploring the City of Love."
+        },
+        {
+            "id": "seine-near-sainte-chapelle",
+            "title": "Views Near Sainte-Chapelle",
+            "location": "Paris, France",
+            "category": "scenery",
+            "image": "assets/images/france/gallery/seine-near-sainte-chapelle.jpg",
+            "caption": "Taking in the views along the Seine while exploring the area surrounding Sainte-Chapelle."
+        },
+        {
+            "id": "sisters-tower",
+            "title": "Sister Memories in Paris",
+            "location": "Paris, France",
+            "category": "experiences",
+            "image": "assets/images/france/gallery/sisters-tower.jpg",
+            "caption": "A special memory shared between Danielle and her sister during their visit to the Eiffel Tower."
+        },
+        {
+            "id": "statues-louvre",
+            "title": "Sculptures Inside the Louvre",
+            "location": "Paris, France",
+            "category": "architecture",
+            "image": "assets/images/france/gallery/statues-louvre.jpg",
+            "caption": "Some of the beautiful artwork Danielle and her family had the opportunity to admire inside the Louvre."
+        },
+        {
+            "id": "view-from-tower",
+            "title": "Paris from Above",
+            "location": "Paris, France",
+            "category": "scenery",
+            "image": "assets/images/france/gallery/view-from-tower.jpg",
+            "caption": "One of the incredible views Danielle and her family experienced while visiting the Eiffel Tower."
+        },
+        {
+            "id": "walk-to-notre-dame",
+            "title": "Walking to Notre-Dame",
+            "location": "Paris, France",
+            "category": "scenery",
+            "image": "assets/images/france/gallery/walk-to-notre-dame.jpg",
+            "caption": "Enjoying the smaller sights along the way to Notre-Dame Cathedral."
+        },
+        {
+            "id": "walking-the-seine",
+            "title": "A Walk Along the Seine",
+            "location": "Paris, France",
+            "category": "scenery",
+            "image": "assets/images/france/gallery/walking-the-seine.jpg",
+            "caption": "A peaceful moment spent walking along the Seine and appreciating the surrounding Parisian architecture."
+        }
+        ],
+    "wales": [
+    {
+        "id": "conwy-castle",
+        "title": "Conwy Castle",
+        "location": "Conwy, Wales",
+        "category": "architecture",
+        "image": "assets/images/wales/gallery/conwy-castle.jpg",
+        "caption": "A glimpse of the historic architecture Danielle encountered while exploring Conwy."
+    },
+    {
+        "id": "gizmo",
+        "title": "Finding Gizmo",
+        "location": "North Wales",
+        "category": "experiences",
+        "image": "assets/images/wales/gallery/gizmo.jpg",
+        "caption": "One of the fun little discoveries from Danielle's adventure in Wales."
+    },
+    {
+        "id": "gremlins",
+        "title": "A Little Gremlin Encounter",
+        "location": "North Wales",
+        "category": "experiences",
+        "image": "assets/images/wales/gallery/gremlins.jpg",
+        "caption": "Another unexpected and amusing sight captured while exploring North Wales."
+    },
+    {
+        "id": "llandudno-pier",
+        "title": "Llandudno Pier",
+        "location": "Llandudno, Wales",
+        "category": "scenery",
+        "image": "assets/images/wales/gallery/llandudno-pier.jpg",
+        "caption": "Taking in the coastal scenery during Danielle's time in Llandudno."
+    },
+    {
+        "id": "monkies",
+        "title": "A Little Monkey Business",
+        "location": "North Wales",
+        "category": "experiences",
+        "image": "assets/images/wales/gallery/monkies.jpg",
+        "caption": "One of the more playful photographs from Danielle's time in Wales."
+    },
+    {
+        "id": "rabbit",
+        "title": "A Rabbit Encounter",
+        "location": "North Wales",
+        "category": "experiences",
+        "image": "assets/images/wales/gallery/rabbit.jpg",
+        "caption": "One of the smaller sights Danielle captured along the way."
+    },
+    {
+        "id": "sky-and-sea",
+        "title": "Where the Sky Meets the Sea",
+        "location": "North Wales",
+        "category": "scenery",
+        "image": "assets/images/wales/gallery/sky-and-sea.jpg",
+        "caption": "A beautiful view of the Welsh coastline, capturing the sea and sky."
+    },
+    {
+        "id": "statue-with-friends-and-random",
+        "title": "An Unexpected Group Photo",
+        "location": "North Wales",
+        "category": "experiences",
+        "image": "assets/images/wales/gallery/statue-with-friends-and-random.jpg",
+        "caption": "A fun and unexpected memory from exploring Wales with friends."
+    },
+    {
+        "id": "statue",
+        "title": "A Statue Along the Way",
+        "location": "North Wales",
+        "category": "architecture",
+        "image": "assets/images/wales/gallery/statue.jpg",
+        "caption": "One of the interesting sights Danielle came across during her adventure."
+    },
+    {
+        "id": "stuffies",
+        "title": "Some Familiar Furry Faces",
+        "location": "North Wales",
+        "category": "experiences",
+        "image": "assets/images/wales/gallery/stuffies.jpg",
+        "caption": "A collection of stuffed animals that caught Danielle's attention while exploring Wales."
+    },
+    {
+        "id": "train-back",
+        "title": "The Journey Back",
+        "location": "United Kingdom",
+        "category": "experiences",
+        "image": "assets/images/wales/gallery/train-back.jpg",
+        "caption": "Capturing one last memory on the journey back from Wales."
+    },
+    {
+        "id": "train-with-friend",
+        "title": "Traveling with Friends",
+        "location": "United Kingdom",
+        "category": "experiences",
+        "image": "assets/images/wales/gallery/train-with-friend.jpg",
+        "caption": "Making memories with friends, even during the train journey."
+    }
+    ],
+    "england": []
 }

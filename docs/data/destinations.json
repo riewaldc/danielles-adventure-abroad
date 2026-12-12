@@ -396,13 +396,231 @@
             "description": "With the help of her friends, Danielle picked out a selection of Romanian sweets to try. She enjoyed trying the different desserts and found them all to be really good."
         }
     ],
-
-
         "navigation": {
             "previous": {
                 "name": "Turkey",
                 "path": "destinations/turkey.html"
             }
         }
+    
+    },
+
+    "france": {
+        "name": "France",
+        "subtitle": "Making Memories in the City of Love",
+        "year": "2025",
+        "location": "Paris",
+        "duration": "Short Trip",
+        "tripType": "Family Travel",
+        "heroImage": "assets/images/france/hero.JPG",
+        "coverImage": "assets/images/france/cover.jpg",
+
+        "introduction": [
+            "During her time studying abroad, Danielle had the opportunity to travel to Paris, France, with her family. Unlike some of her other adventures abroad, this trip gave her the opportunity to explore another country while sharing the experience with family.",
+            "Although her time in France was relatively short, Danielle was able to experience a different culture, take in the sights of Paris, and make memories with her family. This adventure became another memorable part of her time abroad and gave her the opportunity to experience the City of Love."
+        ],
+        
+    "attractions": [
+        {
+            "id": "eiffel-tower",
+            "name": "Eiffel Tower",
+            "category": "historic",
+            "location": "Paris, France",
+            "rating": 5,
+            "image": "assets/images/france/attractions/eiffel-tower.jpg",
+            "description": "Seeing the Eiffel Tower and having the opportunity to go all the way to the top was an amazing experience for Danielle. She and her family were able to see the Eiffel Tower both during the day and at night, appreciating its beauty from different perspectives."
+        },
+        {
+            "id": "arc-de-triomphe",
+            "name": "Arc de Triomphe",
+            "category": "historic",
+            "location": "Paris, France",
+            "rating": 4,
+            "image": "assets/images/france/attractions/arc-de-triomphe.jpg",
+            "description": "Although Danielle and her family had hoped to go to the top of the Arc de Triomphe, they unfortunately did not have enough time. While exploring the area, they were able to watch a marching band perform, making their visit even more memorable."
+        },
+        {
+            "id": "notre-dame",
+            "name": "Notre-Dame Cathedral",
+            "category": "historic",
+            "location": "Paris, France",
+            "rating": 4,
+            "image": "assets/images/france/attractions/notre-dame.jpg",
+            "description": "The line to enter Notre-Dame Cathedral was extremely long, so Danielle and her family were unable to go inside. However, they still enjoyed seeing the cathedral from the outside and taking quite a few photographs around it."
+        },
+        {
+            "id": "sainte-chapelle",
+            "name": "Sainte-Chapelle",
+            "category": "historic",
+            "location": "Paris, France",
+            "rating": 4,
+            "image": "assets/images/france/attractions/sainte-chapelle.jpg",
+            "description": "Danielle and her family were only able to see Sainte-Chapelle from the outside since they did not have tickets. Despite not being able to go inside, they still found the surrounding architecture beautiful."
+        },
+        {
+            "id": "louvre",
+            "name": "Louvre Museum",
+            "category": "historic",
+            "location": "Paris, France",
+            "rating": 5,
+            "image": "assets/images/france/attractions/louvre.jpg",
+            "description": "Danielle and her family were not even sure if they would have the opportunity to visit the Louvre since they were unable to purchase tickets ahead of time. Fortunately, they were able to get last-minute walk-in tickets. The interior of the museum was beautiful, and the different pieces of artwork throughout it were breathtaking."
+        },
+        {
+            "id": "seine-river",
+            "name": "Walking Along the Seine",
+            "category": "scenic",
+            "location": "Paris, France",
+            "rating": 5,
+            "image": "assets/images/france/attractions/seine-river.jpg",
+            "description": "With a little extra time between their plans, Danielle and her family had the opportunity to walk along the Seine. Although it was not a particularly long walk, they enjoyed the beautiful views of the buildings lining the river."
+        },
+        {
+            "id": "trocadero",
+            "name": "Trocadéro Gardens",
+            "category": "scenic",
+            "location": "Paris, France",
+            "rating": 5,
+            "image": "assets/images/france/attractions/trocadero.JPG",
+            "description": "Danielle and her family did not spend too much time in the Trocadéro Gardens, but they enjoyed walking through them and appreciating the views from afar. It was another enjoyable part of their time exploring Paris."
+        },
+        {
+            "id": "paris",
+            "name": "Exploring Paris",
+            "category": "scenic",
+            "location": "Paris, France",
+            "rating": 5,
+            "image": "assets/images/france/attractions/paris.jpg",
+            "description": "Danielle and her family had so much fun simply walking around Paris. In between visiting the major attractions, they were able to slow down and appreciate the smaller sights and moments that made their trip memorable."
+        },
+        {
+            "id": "eiffel-tower-night",
+            "name": "Eiffel Tower at Night",
+            "category": "experiences",
+            "location": "Paris, France",
+            "rating": 5,
+            "image": "assets/images/france/attractions/eiffel-tower-night.jpg",
+            "description": "Not only did Danielle and her family have the opportunity to see the Eiffel Tower sparkle at night, but they were also able to see it just as the sun was setting. The beautiful colors of the sunset made their photographs and the overall experience even more memorable."
+        },
+        {
+            "id": "french-pastries",
+            "name": "French Pastries and Desserts",
+            "category": "experiences",
+            "location": "Paris, France",
+            "rating": 5,
+            "image": "assets/images/france/attractions/french-pastries.jpg",
+            "description": "Danielle and her family tried several different French pastries, including croissants and cookies. Danielle also had the opportunity to try crème brûlée and absolutely loved it. Her family enjoyed both sweet and savory crêpes, which were just as amazing."
+        },
+        {
+            "id": "family-in-paris",
+            "name": "Traveling with Family",
+            "category": "experiences",
+            "location": "Paris, France",
+            "rating": 5,
+            "image": "assets/images/france/attractions/family-in-paris.jpg",
+            "description": "Although Danielle had a blast exploring other destinations on her own before her family joined her in Europe, nothing could beat being able to experience these beautiful sights for the first time with her family. Sharing these moments made her trip to France especially meaningful."
+        }
+    ],
+
+
+        "navigation": {
+            "previous": {
+                "name": "Wales",
+                "path": "destinations/wales.html"
+            },
+            "next": {
+                "name": "Turkey",
+                "path": "destinations/turkey.html"
+            }
+        }
+    
+    },
+
+    "wales": {
+        "name": "Wales",
+        "subtitle": "A Little Rain Never Hurt an Adventure",
+        "year": "2025",
+        "location": "North Wales",
+        "duration": "Short Trip",
+        "tripType": "Sightseeing",
+        "heroImage": "assets/images/wales/hero.jpg",
+        "coverImage": "assets/images/wales/cover.jpg",
+
+        "introduction": [
+            "During her time studying abroad, Danielle had the opportunity to explore North Wales, including Llandudno, Llandudno Junction, and Conwy. Although the weather was not necessarily in her favor, she was still able to appreciate the beautiful scenery, historic architecture, and smaller sights along the way. This collection of photographs captures some of the memories from her adventure in Wales."
+        ],
+
+        "attractions": [],
+
+        "navigation": {
+            "previous": {
+                "name": "Scotland",
+                "path": "destinations/scotland.html"
+            },
+            "next": {
+                "name": "France",
+                "path": "destinations/france.html"
+            }
+        }
+    
+    },
+
+    "england": {
+        "name": "England",
+        "subtitle": "A Home Away From Home",
+        "year": "2025",
+        "location": "London and Beyond",
+        "duration": "5 months",
+        "tripType": "Study Abroad",
+        "heroImage": "assets/images/england/hero.jpg",
+        "coverImage": "assets/images/england/cover.jpg",
+
+        "introduction": [
+            "For five months, England became Danielle's home away from home. While studying abroad in London, she had the opportunity to experience what it was like to live in another country rather than simply visit one.",
+            "Although much of her time was spent exploring London, Danielle also had the opportunity to take smaller trips to Bath, Oxford, Canterbury, Salisbury, Liverpool, and Leamington Spa. These trips allowed her to experience different parts of England beyond the city she called home.",
+            "From visiting some of London's most recognizable landmarks to appreciating the smaller moments of everyday life, England became the starting point for many of Danielle's adventures abroad and will always hold a special place in her study abroad experience."
+        ],
+
+        "cities": [
+            {
+                "id": "london",
+                "name": "London"
+            },
+            {
+                "id": "bath",
+                "name": "Bath"
+            },
+            {
+                "id": "oxford",
+                "name": "Oxford"
+            },
+            {
+                "id": "canterbury",
+                "name": "Canterbury"
+            },
+            {
+                "id": "salisbury",
+                "name": "Salisbury & Stonehenge"
+            },
+            {
+                "id": "liverpool",
+                "name": "Liverpool"
+            },
+            {
+                "id": "leamington-spa",
+                "name": "Leamington Spa"
+            }
+        ],
+
+        "attractions": [],
+
+        "navigation": {
+            "next": {
+                "name": "Scotland",
+                "path": "destinations/scotland.html"
+            }
+        }
     }
 }
+
+

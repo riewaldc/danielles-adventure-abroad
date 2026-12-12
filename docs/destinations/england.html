@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+      content="Explore Danielle's five months studying abroad
+      in England, including London, Bath, Oxford, Canterbury,
+      Salisbury, Liverpool, and Leamington Spa.">
+
+    <title>England | Danielle's Adventure Abroad</title>
+
+    <link rel="stylesheet" href="../assets/css/output.css">
+</head>
+
+<body class="bg-cream text-charcoal font-body
+             min-h-screen flex flex-col"
+      data-destination="england">
+
+    <!-- Shared navigation -->
+    <div id="site-header"></div>
+
+    <main class="flex-1">
+
+        <!-- DESTINATION HERO -->
+        <section id="destination-hero">
+
+            <div class="overflow-hidden">
+
+                <img id="destination-hero-image"
+                     alt="Photograph from England"
+                     class="hero-image w-full h-[300px]
+                            md:h-[450px] lg:h-[550px]
+                            object-cover"
+                     fetchpriority="high"
+                     hidden>
+
+            </div>
+
+            <div class="bg-lavender text-center
+                        px-6 py-12 md:py-16">
+
+                <p class="hero-date uppercase
+                          tracking-widest text-sm
+                          text-deep-purple mb-4">
+
+                    The Destinations /
+                    <span id="destination-year"></span>
+
+                </p>
+
+                <h1 id="destination-name"
+                    class="hero-title font-heading
+                           text-5xl md:text-7xl mb-4">
+
+                    England
+
+                </h1>
+
+                <p id="destination-subtitle"
+                   class="hero-description font-heading
+                          text-xl md:text-2xl italic
+                          text-deep-purple mb-8">
+                </p>
+
+                <!-- Trip information -->
+                <div class="hero-label flex flex-wrap
+                            justify-center gap-3 md:gap-6
+                            text-sm text-deep-purple">
+
+                    <span id="destination-location"
+                          class="bg-warm-white
+                                 px-4 py-2 rounded-full">
+                    </span>
+
+                    <span id="destination-duration"
+                          class="bg-warm-white
+                                 px-4 py-2 rounded-full">
+                    </span>
+
+                    <span id="destination-trip-type"
+                          class="bg-warm-white
+                                 px-4 py-2 rounded-full">
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DESTINATION SECTION NAVIGATION -->
+        <nav aria-label="Destination sections"
+             class="bg-warm-white border-b border-lavender
+                    px-6 py-5">
+
+            <div class="flex flex-wrap justify-center
+                        gap-5 md:gap-10 text-sm">
+
+                <a href="#about-trip"
+                   class="text-deep-purple
+                          hover:text-charcoal">
+                    About the Trip
+                </a>
+
+                <a href="#attractions"
+                   class="text-deep-purple
+                          hover:text-charcoal">
+                    Places &amp; Ratings
+                </a>
+
+                <a href="#photo-gallery"
+                   class="text-deep-purple
+                          hover:text-charcoal">
+                    Photo Gallery
+                </a>
+
+            </div>
+
+        </nav>
+
+
+        <!-- ABOUT THE TRIP -->
+        <section id="about-trip"
+                 class="max-w-5xl mx-auto
+                        px-6 py-16 md:py-24
+                        scroll-mt-6">
+
+            <div class="reveal text-center">
+
+                <p class="uppercase tracking-widest
+                          text-sm text-deep-purple mb-3">
+
+                    The Adventure
+
+                </p>
+
+                <h2 class="font-heading text-3xl
+                           md:text-5xl mb-8">
+
+                    About the Trip
+
+                </h2>
+
+                <!-- Populated from JSON -->
+                <div id="destination-introduction"
+                     class="max-w-3xl mx-auto
+                            space-y-5 leading-relaxed
+                            text-base md:text-lg">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ATTRACTIONS AND RECOMMENDATIONS -->
+        <section id="attractions"
+                 class="bg-warm-white
+                        px-6 py-16 md:py-24
+                        scroll-mt-6">
+
+            <div class="max-w-7xl mx-auto">
+
+                <div class="reveal text-center mb-10">
+
+                    <p class="uppercase tracking-widest
+                              text-sm text-deep-purple mb-3">
+
+                        Personal Recommendations
+
+                    </p>
+
+                    <h2 class="font-heading text-3xl
+                               md:text-5xl mb-4">
+
+                        Exploring England
+
+                    </h2>
+
+                    <p class="max-w-2xl mx-auto text-deep-purple">
+
+                        Explore the places Danielle visited throughout
+                        her five months in England. Discover her personal
+                        experiences and recommendations by location
+                        or category.
+
+                    </p>
+
+                </div>
+
+
+                <!-- England location filters -->
+                <div class="mb-8">
+
+                    <p class="text-center text-sm font-medium
+                            text-deep-purple mb-4">
+
+                        Explore by Location
+
+                    </p>
+
+                    <div id="city-filters"
+                        class="flex flex-wrap justify-center
+                                gap-3 mb-6"
+                        role="group"
+                        aria-label="Filter attractions by location">
+                    </div>
+
+                    <div class="max-w-xl mx-auto
+                                border-b border-lavender">
+                    </div>
+
+                </div>
+
+                <p class="text-center text-sm
+                        text-deep-purple mb-4">
+
+                    Filter by Category
+
+                </p>
+
+                <!-- Category filters -->
+                <div id="attraction-filters"
+                     class="flex flex-wrap justify-center
+                            gap-3 mb-8">
+
+                    <button type="button"
+                            data-filter="all"
+                            aria-pressed="true"
+                            class="filter-button
+                                   bg-deep-purple text-white
+                                   px-5 py-2 rounded-full
+                                   text-sm cursor-pointer">
+
+                        All
+
+                    </button>
+
+                    <button type="button"
+                            data-filter="historic"
+                            aria-pressed="false"
+                            class="filter-button
+                                   bg-lavender text-deep-purple
+                                   px-5 py-2 rounded-full
+                                   text-sm cursor-pointer">
+
+                        Historic Sights
+
+                    </button>
+
+                    <button type="button"
+                            data-filter="scenic"
+                            aria-pressed="false"
+                            class="filter-button
+                                   bg-lavender text-deep-purple
+                                   px-5 py-2 rounded-full
+                                   text-sm cursor-pointer">
+
+                        Scenic Walks
+
+                    </button>
+
+                    <button type="button"
+                            data-filter="experiences"
+                            aria-pressed="false"
+                            class="filter-button
+                                   bg-lavender text-deep-purple
+                                   px-5 py-2 rounded-full
+                                   text-sm cursor-pointer">
+
+                        Experiences
+
+                    </button>
+
+                </div>
+
+
+                <!-- Attraction count -->
+                <p id="attraction-count"
+                   aria-live="polite"
+                   class="text-center text-sm
+                          text-deep-purple mb-8">
+                </p>
+
+
+                <!-- Attractions grouped by location -->
+                <div id="attraction-grid"
+                    class="space-y-12">
+                </div>
+
+                <p id="destination-status"
+                   role="status"
+                   class="text-center text-deep-purple mt-8">
+
+                    Loading destination information...
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PHOTO GALLERY -->
+        <section id="photo-gallery"
+                 class="max-w-7xl mx-auto
+                        px-6 py-16 md:py-24
+                        scroll-mt-6">
+
+            <div class="reveal text-center mb-10">
+
+                <p class="uppercase tracking-widest
+                          text-sm text-deep-purple mb-3">
+
+                    Capturing the Moments
+
+                </p>
+
+                <h2 class="font-heading text-3xl
+                           md:text-5xl mb-4">
+
+                    England in Photographs
+
+                </h2>
+
+                <p class="max-w-2xl mx-auto text-deep-purple">
+
+                    From everyday life in London to smaller adventures
+                    across England, explore the memories Danielle
+                    captured throughout her five months abroad.
+
+                    Select a location or photograph to take a closer look.
+
+                </p>
+
+            </div>
+
+
+            <!-- England gallery location filters -->
+            <div class="mb-8">
+
+                <p class="text-center text-sm font-medium
+                        text-deep-purple mb-4">
+
+                    Explore Photographs by Location
+
+                </p>
+
+                <div id="gallery-city-filters"
+                    class="flex flex-wrap justify-center gap-3"
+                    role="group"
+                    aria-label="Filter photographs by location">
+                </div>
+
+                <p id="gallery-photo-count"
+                class="text-center text-sm
+                        text-deep-purple mt-5"
+                aria-live="polite">
+                </p>
+
+            </div>
+
+            <!-- Gallery photographs generated here -->
+            <div id="gallery-grid"
+                 class="grid grid-cols-2
+                        md:grid-cols-3 lg:grid-cols-4
+                        gap-4 md:gap-6">
+            </div>
+
+        </section>
+
+
+        <!-- PREVIOUS AND NEXT DESTINATION -->
+        <section class="border-t border-lavender
+                        px-6 py-10">
+
+            <div class="max-w-7xl mx-auto
+                        flex flex-wrap items-center
+                        justify-between gap-4">
+
+                <a id="previous-destination"
+                   class="text-deep-purple
+                          hover:text-charcoal"
+                   hidden>
+                </a>
+
+                <a href="../index.html#destinations"
+                   class="bg-lavender text-deep-purple
+                          px-5 py-3 rounded-full
+                          text-sm hover:bg-cream">
+
+                    All Destinations
+
+                </a>
+
+                <a id="next-destination"
+                   class="text-deep-purple
+                          hover:text-charcoal"
+                   hidden>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Shared footer -->
+    <div id="site-footer"></div>
+
+    <!-- GSAP Animation Library -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+    <!-- GSAP ScrollTrigger Plugin -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/england.js"></script>
+    <script src="../assets/js/destination.js"></script>
+    <script src="../assets/js/animations.js"></script>
+    <script src="../assets/js/gallery.js"></script>
+
+</body>
+
+</html>
