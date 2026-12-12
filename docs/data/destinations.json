@@ -127,5 +127,282 @@
                 "path": "destinations/wales.html"
             }
         }
+    },
+    
+
+    "turkey": {
+        "name": "Turkey",
+        "subtitle": "A Culture Worth Coming Back For",
+        "year": "2025",
+        "location": "Istanbul",
+        "duration": "4 days",
+        "tripType": "Visiting Friends",
+        "heroImage": "assets/images/turkey/hero.jpg",
+        "coverImage": "assets/images/turkey/cover.jpg",
+
+        "introduction": [
+            "Danielle spent four days in Istanbul, Turkey, where she experienced a new culture that captivated her in ways she will never forget. Although the main reason for visiting Istanbul was to meet up with friends, the trip quickly became about much more than that. Her friends showed her local places, introduced her to new foods, and gave her the opportunity to experience life in Istanbul.",
+            "Throughout her four days in Turkey, Danielle explored the city both with and without her friends. Between the beautiful sights, the food she experienced, and the hospitality she was shown, Istanbul became a destination she hopes to return to someday. This trip gave her memories to last a lifetime and further encouraged her desire to see more of the world."
+        ],
+
+        
+    "attractions": [
+        {
+            "id": "hagia-sophia",
+            "name": "Hagia Sophia",
+            "category": "historic",
+            "location": "Istanbul, Turkey",
+            "rating": 5,
+            "image": "assets/images/turkey/attractions/hagia-sophia.jpg",
+            "description": "Danielle found the views, architecture, and culture surrounding Hagia Sophia absolutely breathtaking. There was so much to appreciate both inside and outside of the building. She would one hundred percent recommend visiting Hagia Sophia while in Istanbul."
+        },
+        {
+            "id": "blue-mosque",
+            "name": "Blue Mosque",
+            "category": "historic",
+            "location": "Istanbul, Turkey",
+            "rating": 4,
+            "image": "assets/images/turkey/attractions/blue-mosque.JPG",
+            "description": "Although Danielle did not get the opportunity to go inside the Blue Mosque, she was able to admire its exterior. She loved looking at the beautiful architecture and would enjoy the opportunity to explore it further if she were to return."
+        },
+        {
+            "id": "galata-tower",
+            "name": "Galata Tower",
+            "category": "historic",
+            "location": "Istanbul, Turkey",
+            "rating": 4,
+            "image": "assets/images/turkey/attractions/galata-tower.jpg",
+            "description": "Although Danielle did not get the opportunity to go up Galata Tower, she enjoyed seeing it from below. The only reason for the slightly lower rating was the trek it took to get there."
+        },
+        {
+            "id": "kadikoy",
+            "name": "Exploring Kadıköy",
+            "category": "scenic",
+            "location": "Kadıköy, Istanbul",
+            "rating": 5,
+            "image": "assets/images/turkey/attractions/kadikoy.jpg",
+            "description": "Kadıköy was home to some amazing food and memorable experiences. Danielle spent her time walking around aimlessly without much of a plan, going wherever she felt like going. She had the time of her life simply exploring the area and experiencing what it had to offer."
+        },
+        {
+            "id": "uskudar",
+            "name": "Exploring Üsküdar",
+            "category": "scenic",
+            "location": "Üsküdar, Istanbul",
+            "rating": 5,
+            "image": "assets/images/turkey/attractions/uskudar.jpg",
+            "description": "Much like her experience in Kadıköy, Danielle enjoyed exploring Üsküdar without a specific plan. She walked around and went wherever she felt like going, allowing herself to experience the area at her own pace."
+        },
+        {
+            "id": "grand-bazaar",
+            "name": "Grand Bazaar",
+            "category": "experiences",
+            "location": "Istanbul, Turkey",
+            "rating": 4,
+            "image": "assets/images/turkey/attractions/grand-bazaar.jpg",
+            "description": "Danielle had fun walking through the Grand Bazaar and searching for little trinkets to bring back to her family. If she had more time and a little more money to spend, she would have happily spent even more time exploring everything the bazaar had to offer."
+        },
+        {
+            "id": "taksim-square",
+            "name": "Taksim Square",
+            "category": "scenic",
+            "location": "Istanbul, Turkey",
+            "rating": 5,
+            "image": "assets/images/turkey/attractions/taksim-square.jpg",
+            "description": "Danielle's first impression of Taksim Square was at night when she first arrived in Turkey. The lighting of the mosque was beautiful and made for a memorable introduction to Istanbul. It was even more beautiful the following morning when she was able to see everything during the day."
+        },
+        {
+            "id": "bosphorus-ferry",
+            "name": "Bosphorus Ferry Ride",
+            "category": "experiences",
+            "location": "Bosphorus, Istanbul",
+            "rating": 4,
+            "image": "assets/images/turkey/attractions/bosphorus-ferry.jpg",
+            "description": "Danielle took the ferry twice during her time in Istanbul. Although she is not a huge fan of boats, she found it incredibly convenient for traveling between the European and Asian sides of Istanbul."
+        },
+        {
+            "id": "turkish-breakfast",
+            "name": "Traditional Turkish Breakfast",
+            "category": "experiences",
+            "location": "Istanbul, Turkey",
+            "rating": 5,
+            "image": "assets/images/turkey/attractions/turkish-breakfast.jpg",
+            "description": "Danielle was not entirely sure what she was getting herself into when trying a traditional Turkish breakfast, but it ended up being an amazing experience. All of the different flavors worked so well together, and she felt incredibly full by the end of the meal."
+        },
+        {
+            "id": "turkish-coffee-tea",
+            "name": "Turkish Coffee and Tea",
+            "category": "experiences",
+            "location": "Istanbul, Turkey",
+            "rating": 5,
+            "image": "assets/images/turkey/attractions/turkish-coffee-tea.jpg",
+            "description": "The first time Danielle tried Turkish tea, she was not sure what to expect. After that first experience, she found herself ordering Turkish tea any chance she got. Although she is not a huge fan of coffee, she still enjoyed trying Turkish coffee for the culture and meaning behind it."
+        },
+        {
+            "id": "istanbul-cats",
+            "name": "The Cats of Istanbul",
+            "category": "experiences",
+            "location": "Istanbul, Turkey",
+            "rating": 5,
+            "image": "assets/images/turkey/attractions/istanbul-cats.jpg",
+            "description": "The cats were probably Danielle's favorite part about Turkey. She enjoyed seeing them everywhere she went and petting them whenever they allowed her to. They brought so much enjoyment to even the smallest moments of her adventure in Istanbul."
+        },
+        {
+            "id": "camlica-mosque",
+            "name": "Büyük Çamlıca Mosque",
+            "category": "historic",
+            "location": "Üsküdar, Istanbul",
+            "rating": 4,
+            "image": "assets/images/turkey/attractions/camlica-mosque.jpg",
+            "description": "Büyük Çamlıca Mosque was a beautiful experience and the only mosque Danielle fully went inside and walked around. She found everything about it beautiful, from the architecture and colors to the atmosphere inside. The only thing that could have made the experience better was if it had been a little less windy that day."
+        }
+    ],
+
+        "navigation": {
+            "previous": {
+                "name": "France",
+                "path": "destinations/france.html"
+            },
+            "next": {
+                "name": "Romania",
+                "path": "destinations/romania.html"
+            }
+        }
+
+    },
+
+    "romania": {
+        "name": "Romania",
+        "subtitle": "Experiencing Life Beyond the Tourist Sights",
+        "year": "2025",
+        "location": "Bucharest and Ploiești",
+        "duration": "4 days",
+        "tripType": "Visiting Friends",
+        "heroImage": "assets/images/romania/hero.jpg",
+        "coverImage": "assets/images/romania/cover.jpg",
+
+        "introduction": [
+            "Danielle spent four days in Romania, where she had the opportunity to explore Bucharest and experience Romanian culture. Much like her trip to Turkey, traveling to Romania gave her the opportunity to spend time with friends while experiencing life in another country.",
+            "In addition to exploring Bucharest, Danielle had the opportunity to visit Ploiești and experience life outside of the capital. From sightseeing and trying traditional Romanian food to spending time with friends, this trip gave Danielle the opportunity to experience Romania beyond its typical tourist attractions."
+        ],
+
+        
+    "attractions": [
+        {
+            "id": "palace-of-parliament",
+            "name": "Palace of Parliament",
+            "category": "historic",
+            "location": "Bucharest, Romania",
+            "rating": 5,
+            "image": "assets/images/romania/attractions/palace-of-parliament.jpg",
+            "description": "Danielle had the opportunity to see the Palace of Parliament both while driving and walking through Bucharest. Although the building was beautiful during the day, seeing it illuminated at night made it even more impressive."
+        },
+        {
+            "id": "national-cathedral",
+            "name": "People's Salvation Cathedral",
+            "category": "historic",
+            "location": "Bucharest, Romania",
+            "rating": 5,
+            "image": "assets/images/romania/attractions/national-cathedral.jpg",
+            "description": "Another sight Danielle had the opportunity to see while both driving and walking through Bucharest. The colors and architecture were astonishing. There really isn't anything Danielle has seen in the United States that she feels can compare to it."
+        },
+        {
+            "id": "romanian-athenaeum",
+            "name": "Romanian Athenaeum",
+            "category": "historic",
+            "location": "Bucharest, Romania",
+            "rating": 4,
+            "image": "assets/images/romania/attractions/romanian-athenaeum.jpg",
+            "description": "Although Danielle did not get the opportunity to go inside the Romanian Athenaeum, seeing it from the outside was beautiful. She took some time to sit outside, enjoy the sunshine, and appreciate her surroundings."
+        },
+        {
+            "id": "arcul-de-triumf",
+            "name": "Arcul de Triumf",
+            "category": "historic",
+            "location": "Bucharest, Romania",
+            "rating": 4,
+            "image": "assets/images/romania/attractions/arcul-de-triumf.jpg",
+            "description": "Danielle passed Arcul de Triumf several times while traveling into and out of the main city center. It was one of the memorable landmarks she had the opportunity to see while traveling around Bucharest."
+        },
+        {
+            "id": "stavropoleos-monastery",
+            "name": "Stavropoleos Monastery",
+            "category": "historic",
+            "location": "Bucharest, Romania",
+            "rating": 5,
+            "image": "assets/images/romania/attractions/stavropoleos-monastery.jpg",
+            "description": "The architecture and beautiful colors throughout Stavropoleos Monastery had Danielle staring for quite some time. This is one of the places she would definitely recommend visiting because of how beautiful it truly is."
+        },
+        {
+            "id": "revolution-square",
+            "name": "Revolution Square",
+            "category": "historic",
+            "location": "Bucharest, Romania",
+            "rating": 5,
+            "image": "assets/images/romania/attractions/revolution-square.jpg",
+            "description": "Despite all the hustle and bustle surrounding Revolution Square, Danielle had so much fun walking around the area. She found herself there both with and without friends, simply taking in the sights and enjoying some people-watching."
+        },
+        {
+            "id": "unknown-soldier",
+            "name": "Tomb of the Unknown Soldier",
+            "category": "historic",
+            "location": "Bucharest, Romania",
+            "rating": 5,
+            "image": "assets/images/romania/attractions/unknown-soldier.jpg",
+            "description": "Seeing the Tomb of the Unknown Soldier illuminated at night was a beautiful experience. The walk there gave Danielle an opportunity to unwind at the end of the day. It also reminded her of the time she visited the Tomb of the Unknown Soldier in Washington, D.C."
+        },
+        {
+            "id": "bucharest",
+            "name": "Exploring Bucharest",
+            "category": "scenic",
+            "location": "Bucharest, Romania",
+            "rating": 5,
+            "image": "assets/images/romania/attractions/bucharest.jpg",
+            "description": "Walking around Bucharest without much of a plan was, in Danielle's opinion, the best way to experience the city. She enjoyed taking in whatever sights she came across and going wherever she felt like going."
+        },
+        {
+            "id": "ploiesti",
+            "name": "Exploring Ploiești",
+            "category": "scenic",
+            "location": "Ploiești, Romania",
+            "rating": 5,
+            "image": "assets/images/romania/attractions/ploiesti.jpg",
+            "description": "Although Danielle did not get to explore much of Ploiești, she spent her time there with friends and visiting their family. It gave her an opportunity to experience a different side of Romania outside of the capital."
+        },
+        {
+            "id": "old-town",
+            "name": "Bucharest Old Town",
+            "category": "scenic",
+            "location": "Bucharest, Romania",
+            "rating": 4,
+            "image": "assets/images/romania/attractions/old-town.jpg",
+            "description": "Danielle enjoyed walking through Bucharest's Old Town and seeing all the different shops that lined the streets."
+        },
+        {
+            "id": "carturesti-carusel",
+            "name": "Cărturești Carusel Bookstore",
+            "category": "experiences",
+            "location": "Bucharest, Romania",
+            "rating": 5,
+            "image": "assets/images/romania/attractions/carturesti-carusel.jpg",
+            "description": "While visiting Cărturești Carusel, Danielle purchased a small deck of cards. These came in handy later in the trip, giving her something to do while waiting for her friends to get ready."
+        },
+        {
+            "id": "romanian-desserts",
+            "name": "Romanian Desserts",
+            "category": "experiences",
+            "location": "Romania",
+            "rating": 4,
+            "image": "assets/images/romania/attractions/romanian-desserts.jpg",
+            "description": "With the help of her friends, Danielle picked out a selection of Romanian sweets to try. She enjoyed trying the different desserts and found them all to be really good."
+        }
+    ],
+
+
+        "navigation": {
+            "previous": {
+                "name": "Turkey",
+                "path": "destinations/turkey.html"
+            }
+        }
     }
 }

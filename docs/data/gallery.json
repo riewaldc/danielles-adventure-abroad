@@ -89,5 +89,266 @@
             "image": "assets/images/scotland/gallery/witchery-shop.jpg",
             "caption": "Another interesting sight discovered while walking through Edinburgh."
         }
+    ],
+    "turkey": [
+        {
+            "id": "camlica-cat",
+            "title": "A Cat at Çamlıca Mosque",
+            "location": "Üsküdar, Istanbul",
+            "category": "nature",
+            "image": "assets/images/turkey/gallery/Camlica-cat.jpg",
+            "caption": "One of the many cats Danielle encountered while exploring Istanbul, this time at Büyük Çamlıca Mosque."
+        },
+        {
+            "id": "camlica-mosque-me-photo",
+            "title": "A Memory at Çamlıca Mosque",
+            "location": "Üsküdar, Istanbul",
+            "category": "experiences",
+            "image": "assets/images/turkey/gallery/camlica-mosque-me-photo.jpg",
+            "caption": "Danielle capturing a personal memory from her visit to the beautiful Büyük Çamlıca Mosque."
+        },
+        {
+            "id": "drink",
+            "title": "Something New to Drink",
+            "location": "Istanbul, Turkey",
+            "category": "food",
+            "image": "assets/images/turkey/gallery/drink.jpg",
+            "caption": "One of the different drinks Danielle experienced during her time in Turkey."
+        },
+        {
+            "id": "dumplings",
+            "title": "Turkish Dumplings",
+            "location": "Istanbul, Turkey",
+            "category": "food",
+            "image": "assets/images/turkey/gallery/dumplings.jpg",
+            "caption": "Another opportunity to experience different flavors and dishes while exploring Turkish cuisine."
+        },
+        {
+            "id": "friends-sea",
+            "title": "Memories by the Water",
+            "location": "Istanbul, Turkey",
+            "category": "experiences",
+            "image": "assets/images/turkey/gallery/friends-sea.jpg",
+            "caption": "Spending time with friends and making memories by the water in Istanbul."
+        },
+        {
+            "id": "friends",
+            "title": "Reunited with Friends",
+            "location": "Istanbul, Turkey",
+            "category": "experiences",
+            "image": "assets/images/turkey/gallery/friends.jpg",
+            "caption": "One of the most meaningful parts of Danielle's trip was getting to spend time with friends."
+        },
+        {
+            "id": "hagia-sophia",
+            "title": "The Beauty of Hagia Sophia",
+            "location": "Istanbul, Turkey",
+            "category": "architecture",
+            "image": "assets/images/turkey/gallery/hagia-sophia.jpg",
+            "caption": "Another photograph capturing the beauty of one of Danielle's most highly recommended places in Istanbul."
+        },
+        {
+            "id": "hostel-view",
+            "title": "A View from the Hostel",
+            "location": "Istanbul, Turkey",
+            "category": "scenery",
+            "image": "assets/images/turkey/gallery/hostel-view.jpg",
+            "caption": "A view from where Danielle stayed during her four-day adventure in Istanbul."
+        },
+        {
+            "id": "inside-camlica-mosque",
+            "title": "Inside Büyük Çamlıca Mosque",
+            "location": "Üsküdar, Istanbul",
+            "category": "architecture",
+            "image": "assets/images/turkey/gallery/inside-camlica-mosque.jpg",
+            "caption": "The beautiful architecture, colors, and details inside the mosque that Danielle enjoyed exploring."
+        },
+        {
+            "id": "near-galata-tower",
+            "title": "Exploring Near Galata Tower",
+            "location": "Istanbul, Turkey",
+            "category": "architecture",
+            "image": "assets/images/turkey/gallery/near-galata-tower.jpg",
+            "caption": "One of the sights captured while making the trek to Galata Tower."
+        },
+        {
+            "id": "taksim-daytime",
+            "title": "Taksim Square by Day",
+            "location": "Istanbul, Turkey",
+            "category": "architecture",
+            "image": "assets/images/turkey/gallery/taksim-daytime.jpg",
+            "caption": "After first seeing Taksim Square at night, Danielle was able to appreciate its beauty again during the day."
+        },
+        {
+            "id": "turkish-delights",
+            "title": "Turkish Delights",
+            "location": "Istanbul, Turkey",
+            "category": "food",
+            "image": "assets/images/turkey/gallery/turkish-delights.jpg",
+            "caption": "A little taste of the sweet side of Turkish cuisine."
+        },
+        {
+            "id": "turkish-sweets-tea",
+            "title": "Turkish Sweets and Tea",
+            "location": "Istanbul, Turkey",
+            "category": "food",
+            "image": "assets/images/turkey/gallery/turkish-sweets-tea.jpg",
+            "caption": "Enjoying Turkish sweets alongside one of Danielle's favorite drinks from her time in Istanbul."
+        },
+        {
+            "id": "water-walk",
+            "title": "A Walk Along the Water",
+            "location": "Istanbul, Turkey",
+            "category": "scenery",
+            "image": "assets/images/turkey/gallery/water-walk.jpg",
+            "caption": "Taking in the surroundings while exploring Istanbul on foot."
+        },
+        {
+            "id": "wetburger",
+            "title": "The Turkish Wet Burger",
+            "location": "Istanbul, Turkey",
+            "category": "food",
+            "image": "assets/images/turkey/gallery/wetburger.jpg",
+            "caption": "One of the unique food experiences from Danielle's adventure in Istanbul."
+        }
+    ],
+    "romania": [
+        {
+            "id": "architecture",
+            "title": "Romanian Architecture",
+            "location": "Romania",
+            "category": "architecture",
+            "image": "assets/images/romania/gallery/architecture.jpg",
+            "caption": "A closer look at some of the architecture Danielle encountered while exploring Romania."
+        },
+        {
+            "id": "cat",
+            "title": "A Furry Friend in Romania",
+            "location": "Romania",
+            "category": "nature",
+            "image": "assets/images/romania/gallery/cat.jpg",
+            "caption": "Another furry friend captured during Danielle's adventures abroad."
+        },
+        {
+            "id": "dodo-family-cat",
+            "title": "The Family Cat",
+            "location": "Romania",
+            "category": "experiences",
+            "image": "assets/images/romania/gallery/dodo-family-cat.jpg",
+            "caption": "A smaller memory from Danielle's time visiting friends and their family in Romania."
+        },
+        {
+            "id": "food-with-friends",
+            "title": "Sharing a Meal with Friends",
+            "location": "Romania",
+            "category": "food",
+            "image": "assets/images/romania/gallery/food-with-friends.jpg",
+            "caption": "Enjoying good food and spending time with friends during her Romanian adventure."
+        },
+        {
+            "id": "friends-2",
+            "title": "More Memories with Friends",
+            "location": "Romania",
+            "category": "experiences",
+            "image": "assets/images/romania/gallery/friends-2.jpg",
+            "caption": "Some of the most memorable parts of traveling abroad were the moments Danielle shared with friends."
+        },
+        {
+            "id": "friends",
+            "title": "Time with Friends",
+            "location": "Romania",
+            "category": "experiences",
+            "image": "assets/images/romania/gallery/friends.jpg",
+            "caption": "A personal memory from Danielle's time visiting friends in Romania."
+        },
+        {
+            "id": "inside-stavropoleos-monastery",
+            "title": "Inside Stavropoleos Monastery",
+            "location": "Bucharest, Romania",
+            "category": "architecture",
+            "image": "assets/images/romania/gallery/inside-the-stavropoleos-monastery.jpg",
+            "caption": "The beautiful interior details and colors of Stavropoleos Monastery that caught Danielle's attention."
+        },
+        {
+            "id": "more-of-the-stavropoleos-monastery",
+            "title": "The Details of Stavropoleos Monastery",
+            "location": "Bucharest, Romania",
+            "category": "architecture",
+            "image": "assets/images/romania/gallery/more-of-the-stavropoleos-monastery.JPG",
+            "caption": "Another perspective of the beautiful architecture that made Stavropoleos Monastery one of Danielle's highly recommended sights."
+        },
+        {
+            "id": "more-stavropoleos-monastery",
+            "title": "More of Stavropoleos Monastery",
+            "location": "Bucharest, Romania",
+            "category": "architecture",
+            "image": "assets/images/romania/gallery/more-stavropoleos-monastery.jpg",
+            "caption": "Additional details from one of Danielle's favorite architectural sights in Bucharest."
+        },
+        {
+            "id": "park-walk",
+            "title": "A Walk Through the Park",
+            "location": "Romania",
+            "category": "nature",
+            "image": "assets/images/romania/gallery/park-walk.jpg",
+            "caption": "Taking some time to slow down, walk around, and enjoy the surroundings."
+        },
+        {
+            "id": "parliament-at-night",
+            "title": "Palace of Parliament at Night",
+            "location": "Bucharest, Romania",
+            "category": "architecture",
+            "image": "assets/images/romania/gallery/parliament-at-night.jpg",
+            "caption": "Although the Palace of Parliament was beautiful during the day, Danielle found it even more impressive when illuminated at night."
+        },
+        {
+            "id": "scenary",
+            "title": "Taking in the Scenery",
+            "location": "Romania",
+            "category": "scenery",
+            "image": "assets/images/romania/gallery/scenary.jpg",
+            "caption": "One of the many views captured during Danielle's time exploring Romania."
+        },
+        {
+            "id": "shwarma",
+            "title": "Shawarma in Romania",
+            "location": "Romania",
+            "category": "food",
+            "image": "assets/images/romania/gallery/shwarma.jpg",
+            "caption": "Another food memory from Danielle's travels through Romania."
+        },
+        {
+            "id": "some-romanian-food",
+            "title": "A Taste of Romania",
+            "location": "Romania",
+            "category": "food",
+            "image": "assets/images/romania/gallery/some-romanian-food.jpg",
+            "caption": "Experiencing different foods was another part of Danielle's time in Romania."
+        },
+        {
+            "id": "staring-cat",
+            "title": "A Curious Cat",
+            "location": "Romania",
+            "category": "nature",
+            "image": "assets/images/romania/gallery/staring-cat.jpg",
+            "caption": "A little moment with another cat during Danielle's travels."
+        },
+        {
+            "id": "subway-graffiti",
+            "title": "Subway Street Art",
+            "location": "Romania",
+            "category": "experiences",
+            "image": "assets/images/romania/gallery/subway-graffiti.jpg",
+            "caption": "One of the unexpected sights captured while exploring Romania and taking in everyday life."
+        },
+        {
+            "id": "sunset",
+            "title": "A Romanian Sunset",
+            "location": "Romania",
+            "category": "scenery",
+            "image": "assets/images/romania/gallery/sunset.jpg",
+            "caption": "A beautiful moment captured as another day of Danielle's adventure came to an end."
+        }
     ]
+
 }
