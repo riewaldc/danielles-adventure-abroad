@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A collection of food and cultural memories from Danielle’s adventures abroad.">
+    <title>Food &amp; Culture | Danielle's Adventure Abroad</title>
+    <link rel="stylesheet" href="assets/css/output.css">
+</head>
+<body class="bg-cream text-charcoal font-body min-h-screen flex flex-col">
+    <div id="site-header"></div>
+    <main class="flex-1">
+        <section>
+            <div class="overflow-hidden">
+                <img src="assets/images/food/hero.jpg" alt="Food &amp; Culture cover photograph" class="hero-image w-full h-[300px] md:h-[450px] object-cover" fetchpriority="high">
+            </div>
+            <div class="bg-lavender text-center px-6 py-12 md:py-16">
+                <p class="hero-date uppercase tracking-widest text-sm text-deep-purple mb-4">A Taste of Adventure</p>
+                <h1 class="hero-title font-heading text-5xl md:text-7xl mb-4">Food &amp; Culture</h1>
+                <p class="hero-description font-heading text-xl md:text-2xl italic text-deep-purple">Experiencing the world one bite at a time.</p>
+            </div>
+        </section>
+        <section class="max-w-7xl mx-auto px-6 py-12 md:py-20">
+            <p class="max-w-3xl mx-auto text-center leading-relaxed mb-10 text-base md:text-lg">A collection of food and cultural memories from Danielle’s adventures abroad.</p>
+            <p id="page-status" role="status" class="text-center text-deep-purple mb-4">Loading...</p>
+            <div id="food-filters" role="group" aria-label="Filter by country" class="flex flex-wrap justify-center gap-3 mb-6"></div>
+<p id="food-count" aria-live="polite" class="text-center text-deep-purple text-sm mb-8"></p>
+<div id="food-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"></div>
+        </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+    
+    <script src="assets/js/food.js"></script>
+</body>
+</html>

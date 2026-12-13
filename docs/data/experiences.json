@@ -1,0 +1,62 @@
+[
+    {
+        "id": "greatest-showman",
+        "title": "The Greatest Showman Live",
+        "description": "A photograph from a live entertainment experience.",
+        "images": [
+            "assets/images/experiences/greatest-showman-live.jpg"
+        ]
+    },
+    {
+        "id": "lion-king",
+        "title": "The Lion King",
+        "description": "A memory from the theatre.",
+        "images": [
+            "assets/images/experiences/Lion-King.jpg"
+        ]
+    },
+    {
+        "id": "mark-ambor",
+        "title": "Mark Ambor",
+        "description": "A collection of photographs from the Mark Ambor concert.",
+        "images": [
+            "assets/images/experiences/mark-ambor-england.jpg",
+            "assets/images/experiences/mark-ambor-black-and-white.JPG",
+            "assets/images/experiences/mark-ambor-end-of-night.JPG"
+        ]
+    },
+    {
+        "id": "mrs-doubtfire",
+        "title": "Mrs. Doubtfire",
+        "description": "A theatre memory shared with Danielle’s dad.",
+        "images": [
+            "assets/images/experiences/mrs-doubtfire-dad-me.jpg"
+        ]
+    },
+    {
+        "id": "richard-ii",
+        "title": "Richard II",
+        "description": "Another theatre memory from Danielle’s time abroad.",
+        "images": [
+            "assets/images/experiences/richard-2.jpg"
+        ]
+    },
+    {
+        "id": "great-gatsby",
+        "title": "The Great Gatsby",
+        "description": "A photograph from a Great Gatsby experience.",
+        "images": [
+            "assets/images/experiences/the-great-gatsby.jpg"
+        ]
+    },
+    {
+        "id": "vincent-lima",
+        "title": "Vincent Lima",
+        "description": "Photographs from the Vincent Lima music experience, including the opening act.",
+        "images": [
+            "assets/images/experiences/vincent-lima.jpg",
+            "assets/images/experiences/vincent-lima-guitar.jpg",
+            "assets/images/experiences/vl-band-opener.jpg"
+        ]
+    }
+]

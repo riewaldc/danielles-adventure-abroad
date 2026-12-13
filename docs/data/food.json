@@ -1,0 +1,146 @@
+[
+    {
+        "id": "amorino-gelato",
+        "title": "Amorino Gelato",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/amorino-gelato.jpg",
+        "description": "A food memory from Danielle’s time abroad: amorino gelato."
+    },
+    {
+        "id": "avocado-toast",
+        "title": "Avocado Toast",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/avocado-toast.jpg",
+        "description": "A food memory from Danielle’s time abroad: avocado toast."
+    },
+    {
+        "id": "big_daddy_ramen",
+        "title": "Big Daddy Ramen",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/Big_Daddy_Ramen.jpg",
+        "description": "A food memory from Danielle’s time abroad: big daddy ramen."
+    },
+    {
+        "id": "dutch-pancakes",
+        "title": "Dutch Pancakes",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/dutch-pancakes.jpg",
+        "description": "A food memory from Danielle’s time abroad: dutch pancakes."
+    },
+    {
+        "id": "eclair",
+        "title": "Éclair",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/eclair.jpg",
+        "description": "A food memory from Danielle’s time abroad: éclair."
+    },
+    {
+        "id": "kinder-bueno-cinnamon-roll",
+        "title": "Kinder Bueno Cinnamon Roll",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/kinder-bueno-cinnamon-roll.jpg",
+        "description": "A food memory from Danielle’s time abroad: kinder bueno cinnamon roll."
+    },
+    {
+        "id": "knoops",
+        "title": "Knoops",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/knoops.jpg",
+        "description": "A food memory from Danielle’s time abroad: knoops."
+    },
+    {
+        "id": "koppargerb-mixed-fruit-hard-cider",
+        "title": "Mixed Fruit Hard Cider",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/koppargerb-mixed-fruit-hard-cider.jpg",
+        "description": "A food memory from Danielle’s time abroad: mixed fruit hard cider."
+    },
+    {
+        "id": "loaded-mac-and-cheese",
+        "title": "Loaded Mac and Cheese",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/loaded-mac-and-cheese.jpg",
+        "description": "A food memory from Danielle’s time abroad: loaded mac and cheese."
+    },
+    {
+        "id": "mushroom-pasta",
+        "title": "Mushroom Pasta",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/mushroom-pasta.jpg",
+        "description": "A food memory from Danielle’s time abroad: mushroom pasta."
+    },
+    {
+        "id": "mushroom-pizza",
+        "title": "Mushroom Pizza",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/mushroom-pizza.jpg",
+        "description": "A food memory from Danielle’s time abroad: mushroom pizza."
+    },
+    {
+        "id": "pasta-and-soup",
+        "title": "Pasta and Soup",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/pasta-and-soup.jpg",
+        "description": "A food memory from Danielle’s time abroad: pasta and soup."
+    },
+    {
+        "id": "pizza-canterbury",
+        "title": "Pizza in Canterbury",
+        "country": "England",
+        "location": "Canterbury, England",
+        "image": "assets/images/food/pizza-canterbury.jpg",
+        "description": "A food memory from Danielle’s time abroad: pizza in canterbury."
+    },
+    {
+        "id": "pizza-flatbread",
+        "title": "Pizza Flatbread",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/pizza-flatbread.jpg",
+        "description": "A food memory from Danielle’s time abroad: pizza flatbread."
+    },
+    {
+        "id": "rekorderlig-mango-hard-cider",
+        "title": "Mango Hard Cider",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/rekorderlig-mango-hard-cider.jpg",
+        "description": "A food memory from Danielle’s time abroad: mango hard cider."
+    },
+    {
+        "id": "sweet-treats",
+        "title": "Sweet Treats",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/sweet-treats.jpg",
+        "description": "A food memory from Danielle’s time abroad: sweet treats."
+    },
+    {
+        "id": "turkish-breakfast",
+        "title": "Turkish Breakfast",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/turkish-breakfast.jpg",
+        "description": "A food memory from Danielle’s time abroad: turkish breakfast."
+    },
+    {
+        "id": "wetburger",
+        "title": "Wet Burger",
+        "country": "Unspecified",
+        "location": "",
+        "image": "assets/images/food/wetburger.jpg",
+        "description": "A food memory from Danielle’s time abroad: wet burger."
+    }
+]

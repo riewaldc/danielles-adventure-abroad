@@ -1,0 +1,37 @@
+[
+    {
+        "id": "camden-market-people",
+        "title": "People at Camden Market",
+        "location": "Camden, London",
+        "image": "assets/images/photo-journal/camden-market-people.jpg",
+        "caption": ""
+    },
+    {
+        "id": "camden-market-river",
+        "title": "A View Around Camden Market",
+        "location": "Camden, London",
+        "image": "assets/images/photo-journal/camden-market-river.jpg",
+        "caption": ""
+    },
+    {
+        "id": "mamma-mia",
+        "title": "Mamma Mia!",
+        "location": "",
+        "image": "assets/images/photo-journal/mamma-mia.jpg",
+        "caption": ""
+    },
+    {
+        "id": "movie-recreation",
+        "title": "Recreating a Movie Moment",
+        "location": "",
+        "image": "assets/images/photo-journal/movie-recreation.jpg",
+        "caption": ""
+    },
+    {
+        "id": "telephone-booth",
+        "title": "Telephone Booth",
+        "location": "",
+        "image": "assets/images/photo-journal/telephone-booth.jpg",
+        "caption": ""
+    }
+]

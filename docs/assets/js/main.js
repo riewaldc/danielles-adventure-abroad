@@ -11,7 +11,7 @@ function siteUrl(path) {
 const navigationLinks = [
     { name: "Home", path: "index.html" },
     { name: "Destinations", path: "index.html#destinations" },
-    { name: "Food & Culture", path: "food-culture.html" },
+    { name: "Food & Culture", path: "food.html" },
     { name: "Experiences", path: "experiences.html" },
     { name: "Photo Journal", path: "photo-journal.html" }
 ];
