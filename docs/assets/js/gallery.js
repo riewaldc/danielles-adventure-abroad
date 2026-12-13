@@ -1,4 +1,5 @@
 
+
 // ==============================
 // INTERACTIVE PHOTO GALLERY
 // ==============================
@@ -20,12 +21,43 @@ async function initializeGallery() {
         );
 
         if (!response.ok) {
-            throw new Error("Unable to load gallery data.");
+
+            throw new Error(
+                "Unable to load gallery data."
+            );
+
         }
 
         const data = await response.json();
 
         const photos = data[galleryKey] || [];
+
+
+        // England uses location-based gallery organization
+
+        if (galleryKey === "england") {
+
+            document.dispatchEvent(
+                new CustomEvent("galleryLoaded", {
+
+                    detail: {
+                        photos: photos,
+                        grid: grid
+                    }
+
+                })
+            );
+
+            console.log(
+                "England gallery data loaded successfully."
+            );
+
+            return;
+
+        }
+
+
+        // Handle destinations without photographs
 
         if (!photos.length) {
 
@@ -36,21 +68,32 @@ async function initializeGallery() {
 
         }
 
+
+        // Display the standard destination gallery
+
         displayGallery(photos, grid);
+
         document.dispatchEvent(
             new CustomEvent("galleryLoaded", {
+
                 detail: {
                     photos: photos,
                     grid: grid
                 }
+
             })
         );
 
+
         if (typeof ScrollTrigger !== "undefined") {
+
             ScrollTrigger.refresh();
+
         }
 
-        console.log("Photo gallery loaded successfully.");
+        console.log(
+            "Photo gallery loaded successfully."
+        );
 
     } catch (error) {
 
@@ -62,6 +105,7 @@ async function initializeGallery() {
     }
 
 }
+
 
 
 // ==============================

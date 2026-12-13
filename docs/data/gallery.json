@@ -546,5 +546,763 @@
         "caption": "Making memories with friends, even during the train journey."
     }
     ],
-    "england": []
+    "england": [
+    {
+        "id": "london-covent-garden",
+        "title": "Covent Garden",
+        "city": "london",
+        "location": "London, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/london/covent-garden.jpg",
+        "caption": "One of the memories from Danielle’s time exploring London."
+    },
+    {
+        "id": "london-family-big-ben-parliament",
+        "title": "Family Memories at Big Ben",
+        "city": "london",
+        "location": "London, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/london/family-big-ben-parliament.jpg",
+        "caption": "A special family memory in front of Big Ben and the Houses of Parliament."
+    },
+    {
+        "id": "london-harrods",
+        "title": "Harrods",
+        "city": "london",
+        "location": "London, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/london/harrods.jpg",
+        "caption": "One of the memories from Danielle’s time exploring London."
+    },
+    {
+        "id": "london-inside-windsor",
+        "title": "Inside Windsor Castle",
+        "city": "london",
+        "location": "Windsor, Berkshire, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/london/inside-windsor.jpg",
+        "caption": "A glimpse of the interior during Danielle’s visit to Windsor Castle."
+    },
+    {
+        "id": "london-kingsman-tailor-building",
+        "title": "The Kingsman Tailor Building",
+        "city": "london",
+        "location": "London, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/london/kingsman-tailor-building.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring London."
+    },
+    {
+        "id": "london-night-london-eye",
+        "title": "The London Eye at Night",
+        "city": "london",
+        "location": "London, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/london/night-london-eye.jpg",
+        "caption": "The London Eye seen after dark during Danielle’s time abroad."
+    },
+    {
+        "id": "london-queen-mary-university-of-london",
+        "title": "Queen Mary University of London",
+        "city": "london",
+        "location": "London, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/london/Queen-mary-university-of-london.jpg",
+        "caption": "A photograph of Queen Mary University of London from Danielle’s time studying abroad."
+    },
+    {
+        "id": "london-river-thames-green",
+        "title": "Greenery Along the Thames",
+        "city": "london",
+        "location": "London, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/london/river-thames-green.jpg",
+        "caption": "A green riverside view along the Thames."
+    },
+    {
+        "id": "london-super-bowl-party",
+        "title": "Super Bowl Party",
+        "city": "london",
+        "location": "London, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/london/super-bowl-party.jpg",
+        "caption": "A memory from a Super Bowl party during Danielle’s time abroad."
+    },
+    {
+        "id": "london-windsor-castle-view",
+        "title": "A View of Windsor Castle",
+        "city": "london",
+        "location": "Windsor, Berkshire, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/london/windsor-castle-view.jpg",
+        "caption": "A view of the castle from Danielle’s trip to Windsor."
+    },
+    {
+        "id": "bath-bath-cathedral",
+        "title": "Bath's Historic Church",
+        "city": "bath",
+        "location": "Bath, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/bath/bath cathedral.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Bath."
+    },
+    {
+        "id": "bath-bath-rooms-helio-exhibit",
+        "title": "The Helio Exhibit",
+        "city": "bath",
+        "location": "Bath, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/bath/bath-rooms-helio-exhibit.jpg",
+        "caption": "A photograph from the Helio exhibit during the visit to Bath."
+    },
+    {
+        "id": "bath-bath-streets",
+        "title": "Walking Through Bath",
+        "city": "bath",
+        "location": "Bath, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/bath/bath-streets.jpg",
+        "caption": "A view from Danielle’s adventure in Bath."
+    },
+    {
+        "id": "bath-bridgerton-modiste",
+        "title": "The Bridgerton Modiste",
+        "city": "bath",
+        "location": "Bath, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/bath/bridgerton-modiste.jpg",
+        "caption": "A little connection to Bridgerton discovered while exploring Bath."
+    },
+    {
+        "id": "bath-bridgerton-scene-location",
+        "title": "A Bridgerton Filming Location",
+        "city": "bath",
+        "location": "Bath, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/bath/bridgerton-scene-location.jpg",
+        "caption": "A filming location connected to Bridgerton, captured during the Bath trip."
+    },
+    {
+        "id": "bath-colorful-sunset-streets",
+        "title": "Colorful Streets at Sunset",
+        "city": "bath",
+        "location": "Bath, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/bath/colorful-sunset-streets.jpg",
+        "caption": "A view from Danielle’s adventure in Bath."
+    },
+    {
+        "id": "bath-frankenstein-museum",
+        "title": "The Frankenstein Museum",
+        "city": "bath",
+        "location": "Bath, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/bath/frankenstein-museum.jpg",
+        "caption": "One of the memories from Danielle’s time exploring Bath."
+    },
+    {
+        "id": "bath-frankenstein",
+        "title": "A Frankenstein Encounter",
+        "city": "bath",
+        "location": "Bath, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/bath/frankenstein.jpg",
+        "caption": "One of the memories from Danielle’s time exploring Bath."
+    },
+    {
+        "id": "bath-inside-bath-cathedral",
+        "title": "Inside the Historic Church",
+        "city": "bath",
+        "location": "Bath, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/bath/inside-bath-cathedral.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Bath."
+    },
+    {
+        "id": "bath-outside-cathedral",
+        "title": "Historic Architecture in Bath",
+        "city": "bath",
+        "location": "Bath, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/bath/outside-cathedral.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Bath."
+    },
+    {
+        "id": "bath-potions-frankenstein",
+        "title": "Potions at the Frankenstein Museum",
+        "city": "bath",
+        "location": "Bath, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/bath/potions-frankenstein.jpg",
+        "caption": "One of the memories from Danielle’s time exploring Bath."
+    },
+    {
+        "id": "bath-sunset-streets-of-bath",
+        "title": "Sunset in Bath",
+        "city": "bath",
+        "location": "Bath, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/bath/sunset-streets-of-bath.jpg",
+        "caption": "A view from Danielle’s adventure in Bath."
+    },
+    {
+        "id": "oxford-bookstore",
+        "title": "An Oxford Bookstore",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/oxford/bookstore.jpg",
+        "caption": "One of the memories from Danielle’s time exploring Oxford."
+    },
+    {
+        "id": "oxford-botanical-fountain",
+        "title": "The Garden Fountain",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "nature",
+        "image": "assets/images/england/gallery/oxford/botanical-fountain.jpg",
+        "caption": "A little piece of nature captured during Danielle’s time in Oxford."
+    },
+    {
+        "id": "oxford-botanical-gardens-greenhouse",
+        "title": "Inside the Greenhouse",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "nature",
+        "image": "assets/images/england/gallery/oxford/botanical-gardens-greenhouse.jpg",
+        "caption": "A little piece of nature captured during Danielle’s time in Oxford."
+    },
+    {
+        "id": "oxford-botanical-gardens",
+        "title": "Oxford's Botanic Garden",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "nature",
+        "image": "assets/images/england/gallery/oxford/botanical-gardens.jpg",
+        "caption": "A little piece of nature captured during Danielle’s time in Oxford."
+    },
+    {
+        "id": "oxford-botanical-lilies",
+        "title": "Lilies in the Garden",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "nature",
+        "image": "assets/images/england/gallery/oxford/botanical-lilies.jpg",
+        "caption": "A little piece of nature captured during Danielle’s time in Oxford."
+    },
+    {
+        "id": "oxford-building-in-archway",
+        "title": "A View Through an Archway",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/oxford/building-in-archway.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Oxford."
+    },
+    {
+        "id": "oxford-building-near-park",
+        "title": "Architecture Near the Park",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/oxford/building-near-park.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Oxford."
+    },
+    {
+        "id": "oxford-buildings-streets-of-oxford",
+        "title": "Buildings Along Oxford's Streets",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/oxford/buildings-streets-of-oxford.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Oxford."
+    },
+    {
+        "id": "oxford-campus-building",
+        "title": "A Campus Building",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/oxford/campus-building.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Oxford."
+    },
+    {
+        "id": "oxford-church",
+        "title": "A Church in Oxford",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/oxford/church.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Oxford."
+    },
+    {
+        "id": "oxford-cinnimon-roll",
+        "title": "A Cinnamon Roll",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "food",
+        "image": "assets/images/england/gallery/oxford/cinnimon-roll.jpg",
+        "caption": "A little food and drink memory from Danielle’s trip to Oxford."
+    },
+    {
+        "id": "oxford-cool-building",
+        "title": "An Interesting Building",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/oxford/cool-building.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Oxford."
+    },
+    {
+        "id": "oxford-county-office",
+        "title": "County Offices",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/oxford/county-office.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Oxford."
+    },
+    {
+        "id": "oxford-friends-at-jrr-tolkein-bench",
+        "title": "Friends at the J. R. R. Tolkien Bench",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/oxford/friends-at-jrr-tolkein-bench.jpg",
+        "caption": "A memory with friends at the bench associated with J. R. R. Tolkien."
+    },
+    {
+        "id": "oxford-friends-walking-oxford",
+        "title": "Exploring Oxford with Friends",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/oxford/friends-walking-oxford.jpg",
+        "caption": "One of the memories from Danielle’s time exploring Oxford."
+    },
+    {
+        "id": "oxford-inside-oxford-campus",
+        "title": "Inside the Oxford Campus",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/oxford/inside-oxford-campus.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Oxford."
+    },
+    {
+        "id": "oxford-oxford-boats",
+        "title": "Boats Along the Water",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/oxford/oxford-boats.jpg",
+        "caption": "A view from Danielle’s adventure in Oxford."
+    },
+    {
+        "id": "oxford-oxford-campus-other",
+        "title": "Another View of the Campus",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/oxford/oxford-campus-other.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Oxford."
+    },
+    {
+        "id": "oxford-oxford-campus",
+        "title": "Oxford Campus",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/oxford/oxford-campus.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Oxford."
+    },
+    {
+        "id": "oxford-oxford-garden-entrance",
+        "title": "The Garden Entrance",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "nature",
+        "image": "assets/images/england/gallery/oxford/oxford-garden-entrance.jpg",
+        "caption": "A little piece of nature captured during Danielle’s time in Oxford."
+    },
+    {
+        "id": "oxford-oxford-hotel",
+        "title": "An Oxford Hotel",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/oxford/oxford-hotel.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Oxford."
+    },
+    {
+        "id": "oxford-river-in-oxford",
+        "title": "A Riverside View",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/oxford/river-in-oxford.jpg",
+        "caption": "A view from Danielle’s adventure in Oxford."
+    },
+    {
+        "id": "oxford-streets-of-oxford",
+        "title": "The Streets of Oxford",
+        "city": "oxford",
+        "location": "Oxford, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/oxford/streets-of-oxford.jpg",
+        "caption": "A view from Danielle’s adventure in Oxford."
+    },
+    {
+        "id": "canterbury-architecture",
+        "title": "Canterbury Architecture",
+        "city": "canterbury",
+        "location": "Canterbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/canterbury/architecture.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Canterbury."
+    },
+    {
+        "id": "canterbury-bar-friends",
+        "title": "Time with Friends",
+        "city": "canterbury",
+        "location": "Canterbury, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/canterbury/bar-friends.jpg",
+        "caption": "One of the memories from Danielle’s time exploring Canterbury."
+    },
+    {
+        "id": "canterbury-boat-building-images",
+        "title": "Views from the Water",
+        "city": "canterbury",
+        "location": "Canterbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/canterbury/boat-building-images.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Canterbury."
+    },
+    {
+        "id": "canterbury-cathedral",
+        "title": "Canterbury Cathedral",
+        "city": "canterbury",
+        "location": "Canterbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/canterbury/cathedral.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Canterbury."
+    },
+    {
+        "id": "canterbury-old-architecture",
+        "title": "Historic Architectural Details",
+        "city": "canterbury",
+        "location": "Canterbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/canterbury/old-architecture.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Canterbury."
+    },
+    {
+        "id": "canterbury-old-building-location",
+        "title": "A Historic Building",
+        "city": "canterbury",
+        "location": "Canterbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/canterbury/old-building-location.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Canterbury."
+    },
+    {
+        "id": "canterbury-old-library",
+        "title": "The Old Library",
+        "city": "canterbury",
+        "location": "Canterbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/canterbury/old-library.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Canterbury."
+    },
+    {
+        "id": "canterbury-pontoon-tour",
+        "title": "A Tour on the Water",
+        "city": "canterbury",
+        "location": "Canterbury, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/canterbury/pontoon-tour.jpg",
+        "caption": "One of the memories from Danielle’s time exploring Canterbury."
+    },
+    {
+        "id": "canterbury-river",
+        "title": "Along the River",
+        "city": "canterbury",
+        "location": "Canterbury, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/canterbury/river.jpg",
+        "caption": "A view from Danielle’s adventure in Canterbury."
+    },
+    {
+        "id": "canterbury-trees-garden",
+        "title": "Trees and Garden Views",
+        "city": "canterbury",
+        "location": "Canterbury, England",
+        "category": "nature",
+        "image": "assets/images/england/gallery/canterbury/trees-garden.jpg",
+        "caption": "A little piece of nature captured during Danielle’s time in Canterbury."
+    },
+    {
+        "id": "canterbury-walking-around-photo",
+        "title": "Exploring Canterbury",
+        "city": "canterbury",
+        "location": "Canterbury, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/canterbury/walking-around-photo.jpg",
+        "caption": "A view from Danielle’s adventure in Canterbury."
+    },
+    {
+        "id": "salisbury-alleyway",
+        "title": "A Salisbury Alleyway",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/salisbury/alleyway.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Salisbury."
+    },
+    {
+        "id": "salisbury-archway",
+        "title": "A Historic Archway",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/salisbury/archway.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Salisbury."
+    },
+    {
+        "id": "salisbury-big-stone",
+        "title": "A Large Stone",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/salisbury/big stone.jpg",
+        "caption": "A view from Danielle’s adventure in Salisbury."
+    },
+    {
+        "id": "salisbury-big-archway",
+        "title": "A Grand Archway",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/salisbury/big-archway.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Salisbury."
+    },
+    {
+        "id": "salisbury-church",
+        "title": "A Church in Salisbury",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/salisbury/church.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Salisbury."
+    },
+    {
+        "id": "salisbury-clock-tower",
+        "title": "The Clock Tower",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/salisbury/clock-tower.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Salisbury."
+    },
+    {
+        "id": "salisbury-cool-bike",
+        "title": "A Bicycle Along the Way",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/salisbury/cool-bike.jpg",
+        "caption": "One of the memories from Danielle’s time exploring Salisbury."
+    },
+    {
+        "id": "salisbury-cool-items",
+        "title": "Interesting Little Finds",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/salisbury/cool-items.jpg",
+        "caption": "One of the memories from Danielle’s time exploring Salisbury."
+    },
+    {
+        "id": "salisbury-friends-again",
+        "title": "More Memories with Friends",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/salisbury/friends-again.jpg",
+        "caption": "One of the memories from Danielle’s time exploring Salisbury."
+    },
+    {
+        "id": "salisbury-friends-at-stonehenge",
+        "title": "Friends at Stonehenge",
+        "city": "salisbury",
+        "location": "Stonehenge, Wiltshire, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/salisbury/friends-at-stonehenge.jpg",
+        "caption": "A group memory from the visit to Stonehenge."
+    },
+    {
+        "id": "salisbury-full-photo-of-church",
+        "title": "A Full View of the Church",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/salisbury/full-photo-of-church.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Salisbury."
+    },
+    {
+        "id": "salisbury-huts",
+        "title": "Huts Along the Way",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/salisbury/huts.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Salisbury."
+    },
+    {
+        "id": "salisbury-river",
+        "title": "A Riverside View",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/salisbury/river.jpg",
+        "caption": "A view from Danielle’s adventure in Salisbury."
+    },
+    {
+        "id": "salisbury-stonehendge",
+        "title": "Stonehenge",
+        "city": "salisbury",
+        "location": "Stonehenge, Wiltshire, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/salisbury/stonehendge.jpg",
+        "caption": "A photograph of the famous stone monument from Danielle’s trip."
+    },
+    {
+        "id": "salisbury-tea",
+        "title": "A Cup of Tea",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "food",
+        "image": "assets/images/england/gallery/salisbury/tea.jpg",
+        "caption": "A little food and drink memory from Danielle’s trip to Salisbury."
+    },
+    {
+        "id": "salisbury-walk-to-salisbury-from-bus",
+        "title": "The Walk into Salisbury",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/salisbury/walk-to-salisbury-from-bus.jpg",
+        "caption": "A view from Danielle’s adventure in Salisbury."
+    },
+    {
+        "id": "salisbury-walking-in-salisbury",
+        "title": "Exploring Salisbury",
+        "city": "salisbury",
+        "location": "Salisbury, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/salisbury/walking-in-salisbury.jpg",
+        "caption": "A view from Danielle’s adventure in Salisbury."
+    },
+    {
+        "id": "liverpool-beatles-bar",
+        "title": "A Beatles-Themed Bar",
+        "city": "liverpool",
+        "location": "Liverpool, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/liverpool/beatles-bar.jpg",
+        "caption": "One of the memories from Danielle’s time exploring Liverpool."
+    },
+    {
+        "id": "liverpool-beatles-statue",
+        "title": "The Beatles Statue",
+        "city": "liverpool",
+        "location": "Liverpool, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/liverpool/beatles-statue.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Liverpool."
+    },
+    {
+        "id": "liverpool-cat-cafe",
+        "title": "A Cat Café",
+        "city": "liverpool",
+        "location": "Liverpool, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/liverpool/cat-cafe.jpg",
+        "caption": "A memory from the cat café in Liverpool."
+    },
+    {
+        "id": "liverpool-ferris-wheel",
+        "title": "Liverpool's Ferris Wheel",
+        "city": "liverpool",
+        "location": "Liverpool, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/liverpool/ferris-wheel.jpg",
+        "caption": "A view from Danielle’s adventure in Liverpool."
+    },
+    {
+        "id": "liverpool-st-georges-hall",
+        "title": "St. George's Hall",
+        "city": "liverpool",
+        "location": "Liverpool, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/liverpool/st-georges-hall.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Liverpool."
+    },
+    {
+        "id": "liverpool-three-graces-beatles-statue",
+        "title": "The Three Graces and Beatles Statue",
+        "city": "liverpool",
+        "location": "Liverpool, England",
+        "category": "architecture",
+        "image": "assets/images/england/gallery/liverpool/three-graces-beatles-statue.jpg",
+        "caption": "A detail of the architecture Danielle captured while exploring Liverpool."
+    },
+    {
+        "id": "liverpool-walking-around",
+        "title": "Exploring Liverpool",
+        "city": "liverpool",
+        "location": "Liverpool, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/liverpool/walking-around.jpg",
+        "caption": "A view from Danielle’s adventure in Liverpool."
+    },
+    {
+        "id": "leamington-spa-bee-bungalo",
+        "title": "A Bee Bungalow",
+        "city": "leamington-spa",
+        "location": "Leamington Spa, England",
+        "category": "nature",
+        "image": "assets/images/england/gallery/leamington-spa/bee-bungalo.jpg",
+        "caption": "A small bee bungalow spotted during the trip to Leamington Spa."
+    },
+    {
+        "id": "leamington-spa-countryside-on-train",
+        "title": "Countryside from the Train",
+        "city": "leamington-spa",
+        "location": "Leamington Spa, England",
+        "category": "scenery",
+        "image": "assets/images/england/gallery/leamington-spa/countryside-on-train.jpg",
+        "caption": "A view of the English countryside from the train on the Leamington Spa trip."
+    },
+    {
+        "id": "leamington-spa-friends",
+        "title": "Memories with Friends",
+        "city": "leamington-spa",
+        "location": "Leamington Spa, England",
+        "category": "experiences",
+        "image": "assets/images/england/gallery/leamington-spa/friends.JPG",
+        "caption": "One of the memories from Danielle’s time exploring Leamington Spa."
+    },
+    {
+        "id": "leamington-spa-gardens",
+        "title": "Garden Views in Leamington Spa",
+        "city": "leamington-spa",
+        "location": "Leamington Spa, England",
+        "category": "nature",
+        "image": "assets/images/england/gallery/leamington-spa/gardens.jpg",
+        "caption": "A little piece of nature captured during Danielle’s time in Leamington Spa."
+    }
+]
+
 }

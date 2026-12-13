@@ -612,7 +612,110 @@
             }
         ],
 
-        "attractions": [],
+        
+    "attractions": [
+        {
+            "id": "big-ben-parliament",
+            "name": "Big Ben & Houses of Parliament",
+            "city": "london",
+            "category": "historic",
+            "location": "Westminster, London",
+            "rating": 5,
+            "image": "assets/images/england/attractions/big-ben-parliament.jpg",
+            "description": "Big Ben and the Houses of Parliament were some of Danielle's favorite sights to see while living in London. The architecture was beautiful both during the day and at night, making it an enjoyable sight regardless of the time of day."
+        },
+        {
+            "id": "buckingham-palace",
+            "name": "Buckingham Palace",
+            "city": "london",
+            "category": "historic",
+            "location": "London, England",
+            "rating": 5,
+            "image": "assets/images/england/attractions/Buckingham-palace.jpg",
+            "description": "Buckingham Palace was a beautiful sight to see during Danielle's time in London. Not only was the palace itself impressive, but the surrounding architecture and gardens were also incredibly pretty and made the entire area enjoyable to explore."
+        },
+        {
+            "id": "covent-garden",
+            "name": "Covent Garden",
+            "city": "london",
+            "category": "experiences",
+            "location": "London, England",
+            "rating": 4,
+            "image": "assets/images/england/attractions/covent-garden.jpg",
+            "description": "Covent Garden was a nice place for Danielle to walk around, grab something to eat, and look through the different shops for little trinkets. It was an enjoyable area to spend some time without necessarily having a specific plan."
+        },
+        {
+            "id": "kew-gardens",
+            "name": "Kew Gardens",
+            "city": "london",
+            "category": "scenic",
+            "location": "Kew, London",
+            "rating": 5,
+            "image": "assets/images/england/attractions/kew-gardens.jpg",
+            "description": "Danielle absolutely loved exploring Kew Gardens. Everything throughout the gardens was incredibly beautiful, making it a wonderful place to walk around, appreciate the scenery, and enjoy a different side of London."
+        },
+        {
+            "id": "london-eye",
+            "name": "London Eye",
+            "city": "london",
+            "category": "experiences",
+            "location": "South Bank, London",
+            "rating": 5,
+            "image": "assets/images/england/attractions/london-eye.jpg",
+            "description": "The London Eye was one of Danielle's favorite ways to truly see London from above. Being able to take in the city from such a different perspective was an amazing experience. It is something Danielle would happily do multiple times and highly recommends to anyone visiting London."
+        },
+        {
+            "id": "naval-college-greenwich",
+            "name": "Old Royal Naval College",
+            "city": "london",
+            "category": "historic",
+            "location": "Greenwich, London",
+            "rating": 4,
+            "image": "assets/images/england/attractions/naval-college-greenwhich.jpg",
+            "description": "Danielle originally visited this area because one of her friends who lives in London attended college here. It was also especially enjoyable because the location was used for filming Bridgerton. Danielle had fun exploring the surroundings and comparing what she saw to familiar scenes from the show."
+        },
+        {
+            "id": "st-pauls-cathedral",
+            "name": "St. Paul's Cathedral",
+            "city": "london",
+            "category": "historic",
+            "location": "London, England",
+            "rating": 5,
+            "image": "assets/images/england/attractions/st-pauls-cathedral.jpg",
+            "description": "Both the interior of St. Paul's Cathedral and the greenery surrounding it were incredibly beautiful. Danielle especially recommends taking the time to climb the stairs if possible. Although there are quite a few steps, the incredible views of London from above make the experience worthwhile."
+        },
+        {
+            "id": "tower-bridge",
+            "name": "Tower Bridge",
+            "city": "london",
+            "category": "historic",
+            "location": "London, England",
+            "rating": 5,
+            "image": "assets/images/england/attractions/tower-bridge.jpg",
+            "description": "Tower Bridge was another beautiful sight that Danielle recommends taking the time to explore. If given the opportunity to go up into the bridge, visitors can enjoy wonderful views of the surrounding area, including a particularly nice view of the Tower of London."
+        },
+        {
+            "id": "tower-of-london",
+            "name": "Tower of London",
+            "city": "london",
+            "category": "historic",
+            "location": "London, England",
+            "rating": 5,
+            "image": "assets/images/england/attractions/tower-of-london.jpg",
+            "description": "Danielle loved how much history and information there was throughout the Tower of London. There was so much to see, read, and explore that someone interested in learning everything could easily spend two separate days here. It is an attraction Danielle highly recommends taking the time to appreciate."
+        },
+        {
+            "id": "windsor-castle",
+            "name": "Windsor Castle",
+            "city": "london",
+            "category": "historic",
+            "location": "Windsor, Berkshire, England",
+            "rating": 5,
+            "image": "assets/images/england/attractions/windsor-castle.jpg",
+            "description": "Windsor Castle and the surrounding area were some of the most amazing historical locations Danielle had the opportunity to explore. For anyone looking to take a trip slightly outside London, Windsor would be one of Danielle's highest recommendations."
+        }
+    ],
+
 
         "navigation": {
             "next": {

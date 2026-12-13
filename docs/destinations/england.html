@@ -112,7 +112,7 @@
                 <a href="#attractions"
                    class="text-deep-purple
                           hover:text-charcoal">
-                    Places &amp; Ratings
+                    Exploring London
                 </a>
 
                 <a href="#photo-gallery"
@@ -180,16 +180,16 @@
                     <h2 class="font-heading text-3xl
                                md:text-5xl mb-4">
 
-                        Exploring England
+                        Exploring London
 
                     </h2>
 
                     <p class="max-w-2xl mx-auto text-deep-purple">
 
                         Explore the places Danielle visited throughout
-                        her five months in England. Discover her personal
-                        experiences and recommendations by location
-                        or category.
+                        her five months living in London. Discover her
+                        favorite sights, personal experiences, and
+                        recommendations.
 
                     </p>
 
@@ -290,9 +290,11 @@
                 </p>
 
 
-                <!-- Attractions grouped by location -->
+                <!-- London attraction cards generated here -->
                 <div id="attraction-grid"
-                    class="space-y-12">
+                    class="grid grid-cols-1
+                            sm:grid-cols-2 lg:grid-cols-3
+                            gap-6 md:gap-8">
                 </div>
 
                 <p id="destination-status"
@@ -367,11 +369,9 @@
 
             </div>
 
-            <!-- Gallery photographs generated here -->
+            <!-- Gallery photographs grouped by location -->
             <div id="gallery-grid"
-                 class="grid grid-cols-2
-                        md:grid-cols-3 lg:grid-cols-4
-                        gap-4 md:gap-6">
+                class="space-y-12">
             </div>
 
         </section>
@@ -427,6 +427,7 @@
     <script src="../assets/js/destination.js"></script>
     <script src="../assets/js/animations.js"></script>
     <script src="../assets/js/gallery.js"></script>
+    <script src="../assets/js/filters.js"></script>
 
 </body>
 
